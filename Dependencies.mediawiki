@@ -1,0 +1,46 @@
+#summary Which programs does this program rely on?
+
+= current dependencies =
+
+== Python ==
+
+ * Reading XML databases
+ * generating .dot files
+
+== GraphViz ==
+
+The graph is created using GraphViz.
+
+http://www.graphviz.org/
+
+= previous dependencies =
+
+== Eq2png ==
+
+The Perl script uses the Perl program eq2png
+
+http://www-users.math.umd.edu/~olsson/eq2png/
+
+to generate PNG files for each equation and each operator.
+
+Common issue: 
+error message "Can't locate XML/DOM.pm"
+
+This can be isolated to eq2png by issuing the command
+
+{{{
+perl eq2png '$\int x^2 dx$' -o file.png
+}}}
+
+if this causes the error message, then install module
+{{{
+perl -MCPAN -e shell 'install XML::DOM'
+}}}
+
+== mash.pl ==
+
+Allows mathematica to be used from a shell
+
+http://ai.eecs.umich.edu/people/dreeves/mash/
+
+http://ai.eecs.umich.edu/people/dreeves/mash/mash.pl
