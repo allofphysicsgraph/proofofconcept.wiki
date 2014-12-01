@@ -1,0 +1,11 @@
+#summary Where do I see this program going? What else needs to be done?
+
+= Planning =
+
+ # generate equations from file. This is the first step because we will need to know the size of each node.
+ # arrange the graph layout by node size, connections. This sets the distance and coordinates
+ # place equations at the nodes on the graph. Generate graph.
+
+= Features to be added =
+  * Incorporate the databases to a user-editable wiki
+http://www.mediawiki.org/wiki/Extension:GraphViz
