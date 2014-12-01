@@ -1,0 +1,14 @@
+#summary Issues known to exist or have been fixed previously
+
+= XML::DOM for perl = 
+
+After a fresh checkout of the code, try running the perl script using
+{{{
+perl statement2png.pl 
+}}}
+Nothing gets produced because of an error, "can't locate XML/DOM.pm"
+
+Solution: install XML::DOM for perl using
+{{{
+sudo perl -MCPAN -e 'install XML::DOM'
+}}}
