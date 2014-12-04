@@ -21,3 +21,6 @@ fit mathematically as syntax rules
 == Kepler's laws of planetary motion ==
 https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion
 
+# The orbit of a planet is an ellipse with the Sun at one of the two foci.
+# A line segment joining a planet and the Sun sweeps out equal areas during equal intervals of time.[1]
+# The square of the orbital period of a planet is proportional to the cube of the semi-major axis of its orbit.
