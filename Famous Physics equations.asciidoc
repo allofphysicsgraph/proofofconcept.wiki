@@ -4,7 +4,6 @@ https://en.wikipedia.org/wiki/Maxwell%27s_equations
 https://en.wikipedia.org/wiki/Schr%C3%B6dinger_equation
 https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence
 https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion
-https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion
 https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation
 https://en.wikipedia.org/wiki/Carnot%27s_theorem_(thermodynamics)
 https://en.wikipedia.org/wiki/Ideal_gas_law
@@ -18,3 +17,7 @@ It's not clear to me how
 https://en.wikipedia.org/wiki/Einstein_notation
 https://en.wikipedia.org/wiki/Bra%E2%80%93ket_notation
 fit mathematically as syntax rules
+
+== Kepler's laws of planetary motion ==
+https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion
+
