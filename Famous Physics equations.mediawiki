@@ -6,7 +6,6 @@ https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence
 https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion
 https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation
 https://en.wikipedia.org/wiki/Carnot%27s_theorem_(thermodynamics)
-https://en.wikipedia.org/wiki/Ideal_gas_law
 https://en.wikipedia.org/wiki/Bridgman%27s_thermodynamic_equations
 https://en.wikipedia.org/wiki/Dirac_equation
 https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws
@@ -22,5 +21,10 @@ fit mathematically as syntax rules
 https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion
 
 # The orbit of a planet is an ellipse with the Sun at one of the two foci.
-# A line segment joining a planet and the Sun sweeps out equal areas during equal intervals of time.[1]
+# A line segment joining a planet and the Sun sweeps out equal areas during equal intervals of time.
 # The square of the orbital period of a planet is proportional to the cube of the semi-major axis of its orbit.
+
+== Ideal Gas Law ==
+https://en.wikipedia.org/wiki/Ideal_gas_law
+
+PV=nRT
