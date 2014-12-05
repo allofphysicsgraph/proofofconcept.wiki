@@ -17,6 +17,18 @@ https://en.wikipedia.org/wiki/Einstein_notation
 https://en.wikipedia.org/wiki/Bra%E2%80%93ket_notation
 fit mathematically as syntax rules
 
+== Planck's Law ==
+
+http://bado-shanai.net/Map%20of%20Physics/mopPlancksderivBRL.htm
+
+https://nanohub.org/wiki/DerivationofPlancksLaw
+
+https://en.wikipedia.org/wiki/Planck's_law
+
+http://disciplinas.stoa.usp.br/pluginfile.php/48089/course/section/16461/qsp_chapter10-plank.pdf
+
+https://www.youtube.com/watch?v=syQbWP-7WC4
+
 == Rocket equation ==
 https://en.wikipedia.org/wiki/Tsiolkovsky_rocket_equation
 
