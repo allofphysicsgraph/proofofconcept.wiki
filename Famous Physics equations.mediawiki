@@ -37,3 +37,12 @@ https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion
 https://en.wikipedia.org/wiki/Ideal_gas_law
 
 PV=nRT
+
+https://www.youtube.com/watch?v=O1qWYUEm8nM
+
+http://quantumfreak.com/derivation-of-pvnrt-the-equation-of-ideal-gas/
+
+http://chemwiki.ucdavis.edu/Physical_Chemistry/Physical_Properties_of_Matter/Phases_of_Matter/Gases/The_Ideal_Gas_Law
+
+http://physics.stackexchange.com/questions/99347/deriving-combined-gas-law-from-boyles-and-charles-laws
+
