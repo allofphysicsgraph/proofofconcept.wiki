@@ -6,7 +6,6 @@ https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence
 https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion
 https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation
 https://en.wikipedia.org/wiki/Carnot%27s_theorem_(thermodynamics)
-https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws
 
 Physics areas covered: Quantum, Classical, Astro, ElectroMagnetism, Thermodynamics, Relativity
 These draw on algebra, calculus, differential equ, PDE, and linear algebra
@@ -14,6 +13,14 @@ It's not clear to me how
 https://en.wikipedia.org/wiki/Einstein_notation
 https://en.wikipedia.org/wiki/Bra%E2%80%93ket_notation
 fit mathematically as syntax rules
+
+== Kirchhoff's circuit laws ==
+
+https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws
+
+http://www.columbia.edu/~dano/courses/power/notes/power/kirchhoff.pdf
+
+http://physics.stackexchange.com/questions/102458/how-can-kvl-kcl-be-derived-from-maxwell-equations
 
 == Dirac equation ==
 
