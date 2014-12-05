@@ -22,6 +22,9 @@ https://en.wikipedia.org/wiki/Tsiolkovsky_rocket_equation
 
 http://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node103.html
 
+http://hyperphysics.phy-astr.gsu.edu/hbase/rocket2.html
+
+http://exploration.grc.nasa.gov/education/rocket/rktpow.html
 
 == Kepler's laws of planetary motion ==
 https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion
