@@ -17,6 +17,12 @@ https://en.wikipedia.org/wiki/Einstein_notation
 https://en.wikipedia.org/wiki/Bra%E2%80%93ket_notation
 fit mathematically as syntax rules
 
+== Rocket equation ==
+https://en.wikipedia.org/wiki/Tsiolkovsky_rocket_equation
+
+http://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node103.html
+
+
 == Kepler's laws of planetary motion ==
 https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion
 
