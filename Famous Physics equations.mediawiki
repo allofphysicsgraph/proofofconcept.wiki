@@ -6,7 +6,6 @@ https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence
 https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion
 https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation
 https://en.wikipedia.org/wiki/Carnot%27s_theorem_(thermodynamics)
-https://en.wikipedia.org/wiki/Dirac_equation
 https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws
 
 Physics areas covered: Quantum, Classical, Astro, ElectroMagnetism, Thermodynamics, Relativity
@@ -15,6 +14,20 @@ It's not clear to me how
 https://en.wikipedia.org/wiki/Einstein_notation
 https://en.wikipedia.org/wiki/Bra%E2%80%93ket_notation
 fit mathematically as syntax rules
+
+== Dirac equation ==
+
+https://en.wikipedia.org/wiki/Dirac_equation
+
+https://www.youtube.com/watch?v=fcU1It6rTMg
+
+http://www2.warwick.ac.uk/fac/sci/physics/current/teach/module_home/px435/dirac.pdf
+
+http://arxiv.org/vc/quant-ph/papers/0607/0607001v1.pdf
+
+http://physics.stackexchange.com/questions/65102/derivation-of-dirac-equation-using-the-lagrangian-density-for-dirac-field
+
+http://quantummechanics.ucsd.edu/ph130a/130_notes/node45.html
 
 == Bridgman's thermodynamic equations ==
 
