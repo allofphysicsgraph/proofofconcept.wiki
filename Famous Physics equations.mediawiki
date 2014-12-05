@@ -1,7 +1,5 @@
 Famous physics equations
-https://en.wikipedia.org/wiki/Wheeler%E2%80%93DeWitt_equation
 https://en.wikipedia.org/wiki/Maxwell%27s_equations
-https://en.wikipedia.org/wiki/Schr%C3%B6dinger_equation
 https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence
 https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion
 https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation
@@ -13,6 +11,37 @@ It's not clear to me how
 https://en.wikipedia.org/wiki/Einstein_notation
 https://en.wikipedia.org/wiki/Bra%E2%80%93ket_notation
 fit mathematically as syntax rules
+
+== Schrodinger equation ==
+
+https://en.wikipedia.org/wiki/Schr%C3%B6dinger_equation
+
+How to Derive the Schrodinger Equation
+http://arxiv.org/pdf/physics/0610121.pdf
+
+https://www.youtube.com/watch?v=IsX5iUKNT2k
+
+http://www.physics.utah.edu/~starykh/phys7640/Lectures/FeynmansDerivation.pdf
+
+Schrödinger equation derived from complex Gaussian propagator with no prior physical assumptions
+http://arxiv.org/abs/1407.5954
+
+== Wheeler-DeWitt equation ==
+
+https://en.wikipedia.org/wiki/Wheeler%E2%80%93DeWitt_equation
+
+http://arxiv.org/abs/physics/9806004
+From Newton's Laws to the Wheeler-DeWitt Equation
+John W. Norbury
+
+http://www.technologyreview.com/view/416113/deriving-the-arrow-of-time/
+http://arxiv.org/abs/0910.5836
+Claus Kiefer
+
+https://journals.aps.org/prd/abstract/10.1103/PhysRevD.38.2468
+Derivation of the Wheeler-DeWitt equation from a path integral for minisuperspace models
+Phys. Rev. D 38, 2468 – Published 15 October 1988
+Jonathan J. Halliwell
 
 == Kirchhoff's circuit laws ==
 
@@ -81,3 +110,8 @@ http://quantumfreak.com/derivation-of-pvnrt-the-equation-of-ideal-gas/
 http://chemwiki.ucdavis.edu/Physical_Chemistry/Physical_Properties_of_Matter/Phases_of_Matter/Gases/The_Ideal_Gas_Law
 
 http://physics.stackexchange.com/questions/99347/deriving-combined-gas-law-from-boyles-and-charles-laws
+
+== relativistic equations of motion ==
+
+Derivation of the relativistic momentum and relativistic equation of motion from Newton's second law and Minkowskian space-time geometry
+http://arxiv.org/abs/1408.3381
