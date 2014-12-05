@@ -1,5 +1,5 @@
-Famous physics equations
-https://en.wikipedia.org/wiki/Maxwell%27s_equations
+Famous physics equations<BR>
+
 https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence
 https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion
 https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation
@@ -11,6 +11,14 @@ It's not clear to me how
 https://en.wikipedia.org/wiki/Einstein_notation
 https://en.wikipedia.org/wiki/Bra%E2%80%93ket_notation
 fit mathematically as syntax rules
+
+== Maxwell's equations ==
+
+https://en.wikipedia.org/wiki/Maxwell%27s_equations
+
+http://www.engr.uconn.edu/~lanbo/DeriveMaxwell.pdf
+
+https://www.youtube.com/watch?v=r2KI8hX4g68
 
 == Schrodinger equation ==
 
