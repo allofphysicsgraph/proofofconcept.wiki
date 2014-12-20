@@ -1,6 +1,4 @@
-#summary List of the various options for design decisions
-
-<wiki:toc max_depth="3" />
+List of the various options for design decisions
 
 = Introduction =
 
