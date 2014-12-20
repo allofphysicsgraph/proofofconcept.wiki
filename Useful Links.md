@@ -13,3 +13,9 @@ http://web.mit.edu/~holden1/www/coursework/math/real_analysis.pdf
 http://www.qedeq.org/0_04_04/doc/math/qedeq_set_theory_v1_en.pdf 
 
 http://en.wikipedia.org/wiki/Zero-product_property
+
+# github logistics
+
+script to backup an organization's GitHub repositories, wiki's and issues
+
+https://gist.github.com/rodw/3073987
