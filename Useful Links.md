@@ -1,5 +1,11 @@
 
 
+http://www.physicsforums.com/showthread.php?t=86019
+
+# MathML
+
+http://answers.semanticweb.com/questions/29827/mathscience-semantic-network-content-mathml-or-openmath
+
 # mathematical foundation 
 
 http://web.mit.edu/~holden1/www/coursework/math/real_analysis.pdf 
