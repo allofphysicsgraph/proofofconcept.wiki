@@ -1,11 +1,11 @@
-#summary Which programs does this program rely on?
+Which programs does this program rely on?
 
 = current dependencies =
 
 == Python ==
 
- * Reading XML databases
- * generating .dot files
+* Reading XML databases
+* generating .dot files
 
 == GraphViz ==
 
