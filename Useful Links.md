@@ -4,6 +4,8 @@ http://www.physicsforums.com/showthread.php?t=86019
 
 # MathML
 
+Content-MathML or OpenMath?
+
 http://answers.semanticweb.com/questions/29827/mathscience-semantic-network-content-mathml-or-openmath
 
 # mathematical foundation 
