@@ -15,29 +15,26 @@ summary: Operators used for this project are defined
 
 # Two argument operators
 
-    *
-    x
-    \
-    ^
-    \cdot
-    +
-    =
-    \int d
-    -
-
-times, cross product, divide, power, dot, add, equals, indefinite integral, subtract
+    *         multiplication
+    x         cross product
+    \         division
+    ^         to the power
+    \cdot     dot product
+    +         addition
+    \int d    indefinite integral
+    -         subtraction
 
 ## special two argument operators
 The following two argument operators are limited to relating the left-hand side (LHS) and right-hand side (RHS) of a statement
 
-    =
-    >
-    <
-    <=
-    >=
-    \approx
-    \propto
-    \neq
+    =          equality
+    >          greater than
+    <          less than
+    <=         less than or equal to
+    >=         greater than or equal to
+    \approx    approximately equal to
+    \propto    proportional to
+    \neq       not equal to
 
 
 # Four arguments 
