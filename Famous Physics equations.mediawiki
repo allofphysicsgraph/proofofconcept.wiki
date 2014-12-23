@@ -16,6 +16,9 @@ fit mathematically as syntax rules
 
 == Maxwell's equations ==
 
+    python bin/list_connection_sets.py | grep -i maxwell
+    maxwell_to_electric_field_wave_equation
+
 https://en.wikipedia.org/wiki/Maxwell%27s_equations
 
 http://www.engr.uconn.edu/~lanbo/DeriveMaxwell.pdf
@@ -96,6 +99,7 @@ http://disciplinas.stoa.usp.br/pluginfile.php/48089/course/section/16461/qsp_cha
 https://www.youtube.com/watch?v=syQbWP-7WC4
 
 == Rocket equation ==
+
 https://en.wikipedia.org/wiki/Tsiolkovsky_rocket_equation
 
 http://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node103.html
@@ -105,6 +109,7 @@ http://hyperphysics.phy-astr.gsu.edu/hbase/rocket2.html
 http://exploration.grc.nasa.gov/education/rocket/rktpow.html
 
 == Kepler's laws of planetary motion ==
+
 https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion
 
 # The orbit of a planet is an ellipse with the Sun at one of the two foci.
@@ -112,6 +117,7 @@ https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion
 # The square of the orbital period of a planet is proportional to the cube of the semi-major axis of its orbit.
 
 == Ideal Gas Law ==
+
 https://en.wikipedia.org/wiki/Ideal_gas_law
 
 PV=nRT
@@ -128,3 +134,15 @@ http://physics.stackexchange.com/questions/99347/deriving-combined-gas-law-from-
 
 Derivation of the relativistic momentum and relativistic equation of motion from Newton's second law and Minkowskian space-time geometry<BR>
 http://arxiv.org/abs/1408.3381
+
+== Heisenberg Uncertainty principle ==
+
+https://en.wikipedia.org/wiki/Uncertainty_principle
+
+http://applet-magic.com/Uncertainty.htm
+
+http://www.pa.msu.edu/~mmoore/Lect23_HeisUncPrinc.pdf
+
+http://www.tjhsst.edu/~2011akessler/notes/hup.pdf
+
+http://onlinelibrary.wiley.com/store/10.1002/9781118148419.app1/asset/app1.pdf;jsessionid=4CFD6011BBB927AB23F952A141BDCCB2.f01t03?v=1&t=i40nrg66&s=d81e9e459fb49564af92fd8a8e98516c9c5b64b3
