@@ -24,6 +24,9 @@ https://www.youtube.com/watch?v=r2KI8hX4g68
 
 == Schrodinger equation ==
 
+    python bin/list_connection_sets.py | grep -i schrodinger
+    derivation_of_Schrodinger_Eq
+
 https://en.wikipedia.org/wiki/Schr%C3%B6dinger_equation
 
 How to Derive the Schrodinger Equation<BR>
