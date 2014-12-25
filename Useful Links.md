@@ -1,4 +1,4 @@
-Fundamental rules for physics mathematical derivations.?
+Fundamental rules for physics mathematical derivations?
 
 http://www.physicsforums.com/showthread.php?t=86019
 
