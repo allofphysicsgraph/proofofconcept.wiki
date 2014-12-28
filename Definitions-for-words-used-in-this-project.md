@@ -30,3 +30,5 @@ operators
 
 products
 * A*B
+
+In logic, a statement which cannot be broken down into smaller statements, also simply called an "atom."
