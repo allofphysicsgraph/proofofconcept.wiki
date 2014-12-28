@@ -72,7 +72,7 @@ Online physics textbook
 
 <a href="https://en.wikipedia.org/wiki/Hilbert's_program">Hilbert's program</a> for mathematics. My intent is similar for physics, though not as rigorous
 
-
+<a href="https://pomax.github.io/bezierinfo">A Primer on Bézier Curves</a>
 
 
 # Projects which are not related
