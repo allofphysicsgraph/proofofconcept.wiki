@@ -17,6 +17,9 @@ http://www.qedeq.org/0_04_04/doc/math/qedeq_set_theory_v1_en.pdf
 http://en.wikipedia.org/wiki/Zero-product_property
 
 http://en.wikipedia.org/wiki/Logicism *
+
+http://en.wikipedia.org/wiki/Timeline_of_mathematics
+
 # github logistics
 
 script to backup an organization's GitHub repositories, wiki's and issues
