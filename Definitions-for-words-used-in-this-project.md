@@ -20,8 +20,9 @@ derivation
 function
 * A mathematical relation such that each element of a given set (domain of the function) is associated with an   element of another set ( range of the function)
 
-theorem
-* a general proposition not self-evident but proved by a chain of reasoning; a truth established by means of accepted truths.
+inference rule
+* a logical form consisting of a function which takes premises, analyzes their syntax, and returns a conclusion (or conclusions)
+* aka transformation rule
 
 lemma
 * a subsidiary or intermediate theorem in an argument or proof.
@@ -29,17 +30,17 @@ lemma
 operator
 *a symbol or function representing a mathematical operation
 
-inference rule
-* a logical form consisting of a function which takes premises, analyzes their syntax, and returns a conclusion (or conclusions)
-* aka transformation rule
-
 statement
 * aka "expression" in Mathematica
 * includes equations and inequalities
 * has LHS, RHS
 
+theorem
+* a general proposition not self-evident but proved by a chain of reasoning; a truth established by means of accepted truths.
+
 terms
 * A+B
+
 
 operators
 * +,x
