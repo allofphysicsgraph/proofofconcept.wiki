@@ -6,7 +6,7 @@ axiom
 * a statement or proposition that is regarded as being established, accepted, or self-evidently true.
 
 consistent
-*No statement and it's negation are both derivable 
+* No statement and it's negation are both derivable 
 
 complete
 * for every statement of a language of the system either the statement or it's negation can be derived.
