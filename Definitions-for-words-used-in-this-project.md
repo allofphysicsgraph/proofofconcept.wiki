@@ -5,11 +5,11 @@ atom
 axiom
 * a statement or proposition that is regarded as being established, accepted, or self-evidently true.
 
-consistent
-* No statement and it's negation are both derivable 
-
 complete
 * for every statement of a language of the system either the statement or it's negation can be derived.
+
+consistent
+* No statement and it's negation are both derivable 
 
 postulate
 * suggest or assume the existence, fact, or truth of (something) as a basis for reasoning, discussion, or belief
@@ -28,7 +28,7 @@ lemma
 * a subsidiary or intermediate theorem in an argument or proof.
 
 operator
-*a symbol or function representing a mathematical operation
+* a symbol or function representing a mathematical operation
 
 statement
 * aka "expression" in Mathematica
