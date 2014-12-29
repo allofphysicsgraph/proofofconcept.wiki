@@ -1,3 +1,8 @@
+http://web.maths.unsw.edu.au/~norman/views2.htm 
+
+interesting viewpoint about the lack of rigor. 
+
+
 Neumann-Bernays-Godel Axioms 
 
 1. Axiom of extension. If A and B are classes and if, for all (sets) x,x is an element of A if and only if x is an element of B, then A is equal to B. Sets with the same elements are the same set
