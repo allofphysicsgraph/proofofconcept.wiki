@@ -17,6 +17,9 @@ postulate
 derivation
 * the obtaining or developing of something from a source or origin.
 
+function
+*A mathematical relation such that each element of a given set (domain of the function) is associated with an element of another set ( range of the function)
+
 theorem
 * a general proposition not self-evident but proved by a chain of reasoning; a truth established by means of accepted truths.
 
