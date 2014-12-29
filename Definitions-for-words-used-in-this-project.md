@@ -1,4 +1,5 @@
 atom 
+
 *a statement which cannot be broken down into smaller statements.
 
 axiom
@@ -22,6 +23,8 @@ theorem
 lemma
 * a subsidiary or intermediate theorem in an argument or proof.
 
+operator
+*a symbol or function representing a mathematical operation
 
 inference rule
 * a logical form consisting of a function which takes premises, analyzes their syntax, and returns a conclusion (or conclusions)
