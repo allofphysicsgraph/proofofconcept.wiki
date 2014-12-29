@@ -1,5 +1,14 @@
+atom 
+*a statement which cannot be broken down into smaller statements.
+
 axiom
 * a statement or proposition that is regarded as being established, accepted, or self-evidently true.
+
+consistent
+*No statement and it's negation are both derivable 
+
+complete
+* for every statement of a language of the system either the statement or it's negation can be derived.
 
 postulate
 * suggest or assume the existence, fact, or truth of (something) as a basis for reasoning, discussion, or belief
@@ -9,6 +18,7 @@ derivation
 
 theorem
 * a general proposition not self-evident but proved by a chain of reasoning; a truth established by means of accepted truths.
+
 lemma
 * a subsidiary or intermediate theorem in an argument or proof.
 
@@ -31,4 +41,3 @@ operators
 products
 * A*B
 
-In logic, a statement which cannot be broken down into smaller statements, also simply called an "atom."
