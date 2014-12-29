@@ -1,6 +1,6 @@
 atom 
 
-*a statement which cannot be broken down into smaller statements.
+* a statement which cannot be broken down into smaller statements.
 
 axiom
 * a statement or proposition that is regarded as being established, accepted, or self-evidently true.
