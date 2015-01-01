@@ -1,19 +1,16 @@
-Inference Rules
+
 
 subXforY
 
 * substitution property of equality 
 
 multLHSbyUnity
+
 * multiplicative identity
 
 multRHSbyUnity
 
 * multiplicative identity
-
-multbothsidesby
-
-dividebothsidesby
 
 functionIsEven
 
@@ -24,10 +21,15 @@ functionIsOdd
 * -f(x) = f(-x)
 
 addZerotoLHS
-additive identity 
 
+*additive identity
+ 
 addZerotoRHS
 multiplicative identity
+
+multbothsidesby
+
+dividebothsidesby
 
 addXtoBothSides
 subtractXfromBothSides
@@ -91,7 +93,6 @@ applyOperatorToBra
 normalizationCondition
 declareGuessSolution
 boundaryCondition
-
 
 
 
