@@ -22,10 +22,11 @@ functionIsOdd
 
 addZerotoLHS
 
-*additive identity
+* additive identity
  
 addZerotoRHS
-multiplicative identity
+
+* additive identity
 
 multbothsidesby
 
