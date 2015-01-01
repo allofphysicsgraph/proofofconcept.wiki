@@ -1,22 +1,27 @@
 Inference Rules
+
 subXforY
-*substitution property of equality 
+
+* substitution property of equality 
 
 multLHSbyUnity
-multiplicative identity
+* multiplicative identity
 
 multRHSbyUnity
-multiplicative identity
+
+* multiplicative identity
 
 multbothsidesby
 
 dividebothsidesby
 
 functionIsEven
-f(x)=f(-x)
+
+* f(x)=f(-x)
 
 functionIsOdd
--f(x) = f(-x)
+
+* -f(x) = f(-x)
 
 addZerotoLHS
 additive identity 
