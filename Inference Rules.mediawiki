@@ -55,7 +55,7 @@
 
     given "A*x=B", addZerotoLHS(feed=C-C) yields "A*x+C-C=B"
 
-==== addZerotoRHS
+==== addZerotoRHS ====
 
 * additive identity
 * example
