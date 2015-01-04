@@ -1,4 +1,13 @@
+== derivation mechanics ==
 
+==== claimLHSequalsRHS ====
+
+==== declareIdentity ====
+
+==== declareGuessSolution ====
+
+
+== algebra ==
 
 ==== subXforY ====
 
@@ -9,234 +18,198 @@
      given "A*x=B", subXforY(input feed=A,output feed=C) yields "C*x=B"
 
 
-multLHSbyUnity
+==== multLHSbyUnity ====
 
 * verbal: "multiple left-hand-side of this expression by unity"
 * origin: multiplicative identity
 * example: given "A*x=B", multLHSbyUnity(feed=C/C) yields "(A*x*C)/C=B"
 
-multRHSbyUnity
+==== multRHSbyUnity ====
 
 * verbal: "multiple left-hand-side of this expression by unity"
 * origin: multiplicative identity
 * example: given "A*x=B", multLHSbyUnity(feed=C/C) yields "A*x=(B*C)/C"
 
-functionIsEven
+==== functionIsEven ====
 
 * f(x)=f(-x)
 * example: cosine
 
-functionIsOdd
+==== functionIsOdd
 
 * -f(x) = f(-x)
 * example: sine
 
-addZerotoLHS
+==== addZerotoLHS
 
 * additive identity
 * example: given "A*x=B", addZerotoLHS(feed=C-C) yields "A*x+C-C=B"
 
-addZerotoRHS
+==== addZerotoRHS
 
 * additive identity
 * example: given "A*x=B", addZerotoRHS(feed=C-C) yields "A*x=B+C-C"
 
-multbothsidesby
+==== multbothsidesby
 
 * example: given "A*x=B", multbothsidesby(feed=2) yields "A*x*2=B*2"
 
-dividebothsidesby
+==== dividebothsidesby
 
 * example: given "A*x=B", 
 
-addXtoBothSides
+==== addXtoBothSides
 
 * example: given "A*x=B", 
 
-subtractXfromBothSides
+==== subtractXfromBothSides
 
 * example: given "A*x=B", 
 
-combineLikeTerms
+==== combineLikeTerms
 
 * example: given "A*x=B", 
 
-solveForX
+==== solveForX
 
-factorOutX
-
-* example: given "A*x=B", 
-
-factorOutXfromLHS
+==== factorOutX
 
 * example: given "A*x=B", 
 
-factorOutXfromRHS
+==== factorOutXfromLHS
 
 * example: given "A*x=B", 
 
-simplify
+==== factorOutXfromRHS
 
 * example: given "A*x=B", 
 
-makeEqPower
+== calculus ==
 
-expandLHS
+==== expandIntegrand ====
 
-expandRHS
-
-swapLHSwithRHS
-
-sumExponents
-
-sumExponentsLHS
-
-sumExponentsRHS
-
-addEqXtoEqY
+== unsorted ==
+==== simplify ====
 
 * example: given "A*x=B", 
 
-subRHSofEqXintoEqY
+==== makeEqPower ====
+
+==== expandLHS ====
+
+==== expandRHS ====
+
+==== swapLHSwithRHS ====
+
+==== sumExponents ====
+
+==== sumExponentsLHS ====
+
+==== sumExponentsRHS ====
+
+==== addEqXtoEqY ====
 
 * example: given "A*x=B", 
 
-subLHSofEqXintoEqY
-
-multEqXbyEqY
+==== subRHSofEqXintoEqY ====
 
 * example: given "A*x=B", 
 
-LHSofEqXeqLHSofEqY
+==== subLHSofEqXintoEqY ====
+
+==== multEqXbyEqY ====
 
 * example: given "A*x=B", 
 
-RHSofEqXeqRHSofEqY
+==== LHSofEqXeqLHSofEqY ====
 
 * example: given "A*x=B", 
 
-EqXisTrueUnderconditionEqY
-
-raiseBothSidesToPower
+==== RHSofEqXeqRHSofEqY ====
 
 * example: given "A*x=B", 
 
-claimEqXequalsEqY
+==== EqXisTrueUnderconditionEqY ====
+
+==== raiseBothSidesToPower ====
 
 * example: given "A*x=B", 
 
-claimLHSequalsRHS
-
-declareIdentity
-
-selectRealParts
+==== claimEqXequalsEqY ====
 
 * example: given "A*x=B", 
 
-selectImagParts
+
+==== selectRealParts ====
 
 * example: given "A*x=B", 
 
-declareFinalEq
+==== selectImagParts ====
 
-declareInitialEq
+* example: given "A*x=B", 
 
-declareAssumption
+==== declareFinalEq ====
 
-AssumeNdimensions
+==== declareInitialEq ====
 
-ReplaceCurlWithLeviCevitaSummationContravariant
+==== declareAssumption ====
 
-ReplaceSummationNotationWithVectorNotation
+==== AssumeNdimensions ====
 
-replaceScalarWithVector
+==== ReplaceCurlWithLeviCevitaSummationContravariant ====
 
-conjugateFunctionX
+==== ReplaceSummationNotationWithVectorNotation ====
 
-conjugateBothSides
+==== replaceScalarWithVector ====
 
-conjugateTransposeBothSides
+==== conjugateFunctionX ====
 
-distributeConjugateTransposeToFactors
+==== conjugateBothSides ====
 
-distributeConjugateToFactors
+==== conjugateTransposeBothSides ====
 
-expandMagnitudeToConjugate
+==== distributeConjugateTransposeToFactors ====
 
-expandIntegrand
+==== distributeConjugateToFactors ====
 
-takeCurlofBothSides
+==== expandMagnitudeToConjugate ====
 
-applyGradientToScalarFunction
 
-applyDivergence
 
-indefIntOver
+==== takeCurlofBothSides ====
 
-indefIntegration
+==== applyGradientToScalarFunction ====
 
-indefIntLHSOver
+==== applyDivergence ====
 
-indefIntRHSOver
+==== indefIntOver ====
 
-IntOverFromTo
+==== indefIntegration ====
 
-EvaluateDefiniteIntegral
+==== indefIntLHSOver ====
 
-differentiateWRT
+==== indefIntRHSOver ====
 
-partialDiffWRT
+==== IntOverFromTo ====
 
-Xcrossbothsidesby
+==== EvaluateDefiniteIntegral ====
 
-bothsidescrossX
+==== differentiateWRT ====
 
-Xdotbothsides
+==== partialDiffWRT ====
 
-bothsidesdotX
+==== Xcrossbothsidesby ====
 
-applyOperatorToKet
+==== bothsidescrossX ====
 
-applyOperatorToBra
+==== Xdotbothsides ====
 
-normalizationCondition
+==== bothsidesdotX ====
 
-declareGuessSolution
+==== applyOperatorToKet ====
 
-boundaryCondition
+==== applyOperatorToBra ====
 
+==== normalizationCondition ====
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+==== boundaryCondition ====
