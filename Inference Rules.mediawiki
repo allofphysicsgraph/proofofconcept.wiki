@@ -22,65 +22,91 @@
 
 * verbal: "multiple left-hand-side of this expression by unity"
 * origin: multiplicative identity
-* example: given "A*x=B", multLHSbyUnity(feed=C/C) yields "(A*x*C)/C=B"
+* example
+
+    given "A*x=B", multLHSbyUnity(feed=C/C) yields "(A*x*C)/C=B"
 
 ==== multRHSbyUnity ====
 
 * verbal: "multiple left-hand-side of this expression by unity"
 * origin: multiplicative identity
-* example: given "A*x=B", multLHSbyUnity(feed=C/C) yields "A*x=(B*C)/C"
+* example
+
+    given "A*x=B", multLHSbyUnity(feed=C/C) yields "A*x=(B*C)/C"
 
 ==== functionIsEven ====
 
 * f(x)=f(-x)
-* example: cosine
+* example
 
-==== functionIsOdd
+    cosine
+
+==== functionIsOdd ====
 
 * -f(x) = f(-x)
-* example: sine
+* example
 
-==== addZerotoLHS
+    sine
 
-* additive identity
-* example: given "A*x=B", addZerotoLHS(feed=C-C) yields "A*x+C-C=B"
+==== addZerotoLHS ====
+
+* origin: additive identity
+* example
+
+    given "A*x=B", addZerotoLHS(feed=C-C) yields "A*x+C-C=B"
 
 ==== addZerotoRHS
 
 * additive identity
-* example: given "A*x=B", addZerotoRHS(feed=C-C) yields "A*x=B+C-C"
+* example
 
-==== multbothsidesby
+    given "A*x=B", addZerotoRHS(feed=C-C) yields "A*x=B+C-C"
 
-* example: given "A*x=B", multbothsidesby(feed=2) yields "A*x*2=B*2"
+==== multbothsidesby ====
+
+* example
+
+    given "A*x=B", multbothsidesby(feed=2) yields "A*x*2=B*2"
 
 ==== dividebothsidesby
 
-* example: given "A*x=B", 
+* example
+
+    given "A*x=B", 
 
 ==== addXtoBothSides
 
-* example: given "A*x=B", 
+* example
+
+    given "A*x=B", 
 
 ==== subtractXfromBothSides
 
-* example: given "A*x=B", 
+* example
+
+    given "A*x=B", 
 
 ==== combineLikeTerms
 
-* example: given "A*x=B", 
+* example
 
-==== solveForX
+    given "A*x=B", 
 
-==== factorOutX
+==== solveForX ====
 
-* example: given "A*x=B", 
+==== factorOutX ====
 
-==== factorOutXfromLHS
+* example
 
-* example: given "A*x=B", 
+    given "A*x=B", 
 
-==== factorOutXfromRHS
+==== factorOutXfromLHS ====
+
+* example
+
+    given "A*x=B", 
+
+==== factorOutXfromRHS ====
 
 * example: given "A*x=B", 
 
@@ -91,7 +117,9 @@
 == unsorted ==
 ==== simplify ====
 
-* example: given "A*x=B", 
+* example
+
+    given "A*x=B", 
 
 ==== makeEqPower ====
 
