@@ -68,25 +68,25 @@
 
     given "A*x=B", multbothsidesby(feed=2) yields "A*x*2=B*2"
 
-==== dividebothsidesby
+==== dividebothsidesby ====
 
 * example
 
     given "A*x=B", 
 
-==== addXtoBothSides
+==== addXtoBothSides ====
 
 * example
 
     given "A*x=B", 
 
-==== subtractXfromBothSides
+==== subtractXfromBothSides ====
 
 * example
 
     given "A*x=B", 
 
-==== combineLikeTerms
+==== combineLikeTerms ====
 
 * example
 
