@@ -5,6 +5,7 @@ subXforY
 * verbal: "substitute variable X for variable Y in this expression"
 * origin: substitution property of equality 
 * example: 
+
     given "A*x=B", subXforY(input feed=A,output feed=C) yields "C*x=B"
 
 multLHSbyUnity
