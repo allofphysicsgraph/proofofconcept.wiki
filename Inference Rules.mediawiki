@@ -4,6 +4,12 @@ Observations on categories of inference rules:
 
 == derivation mechanics ==
 
+==== declareFinalEq ====
+
+==== declareInitialEq ====
+
+==== declareAssumption ====
+
 ==== claimLHSequalsRHS ====
 
 * verbal: "claim left-hand-side equals right-hand-side of this expression"
@@ -48,6 +54,7 @@ Observations on categories of inference rules:
 
 ==== addEqXtoEqY ====
 
+* verbal: add expression X to expression Y
 * example
 
     given "A*x=B" and "C*y=F", addEqXtoEqY yields "A*x+C*y=B+F"
@@ -70,15 +77,25 @@ Observations on categories of inference rules:
 
 ==== multEqXbyEqY ====
 
-* example: given "A*x=B", 
+* verbal: multiply expression X by expression Y
+* example
+
+    given "A*x=B" and "C*y=D", multEqXbyEqY yields "A*x*C*y=B*D"
 
 ==== LHSofEqXeqLHSofEqY ====
 
-* example: given "A*x=B", 
+* verbal: left-hand-side of expression X equals left-hand-side of expression Y
+* example
+
+    given "A*x=B" and "A*x=C", LHSofEqXeqLHSofEqY yields "B=C"
 
 ==== RHSofEqXeqRHSofEqY ====
 
-* example: given "A*x=B", 
+* verbal: right-hand-side of expression X equals right-hand-side of expression Y
+* example
+
+    given "A*x=B" and "C=B", RHSofEqXeqRHSofEqY yields "A*x=C"
+
 ==== subXforY ====
 
 * verbal: "substitute variable X for variable Y in this expression"
@@ -106,17 +123,15 @@ Observations on categories of inference rules:
 
 ==== functionIsEven ====
 
+* terminates derivation
 * f(x)=f(-x)
-* example
-
-    cosine
+* example: cosine
 
 ==== functionIsOdd ====
 
+* terminates derivation
 * -f(x) = f(-x)
-* example
-
-    sine
+* example: sine
 
 ==== addZerotoLHS ====
 
@@ -127,34 +142,39 @@ Observations on categories of inference rules:
 
 ==== addZerotoRHS ====
 
-* additive identity
+* verbal: add zero to the right-hand-side of expression
+* origin: additive identity
 * example
 
     given "A*x=B", addZerotoRHS(feed=C-C) yields "A*x=B+C-C"
 
 ==== multbothsidesby ====
 
+* verbal: "multiply both sides of this expression by"
 * example
 
     given "A*x=B", multbothsidesby(feed=2) yields "A*x*2=B*2"
 
 ==== dividebothsidesby ====
 
-* example
+* verbal: "multiply both sides of this expression by"
+* example:
 
-    given "A*x=B", 
+    given "A*x=B", dividebothsidesby(feed=2) yields "(A*x)/2=B/2"
 
 ==== addXtoBothSides ====
 
-* example
+* verbal: "add the quantity to both sides of the expression"
+* example:
 
-    given "A*x=B", 
+    given "A*x=B", addXtoBothSides(feed=2) yields "A*x+2=B+2"
 
 ==== subtractXfromBothSides ====
 
-* example
+* verbal: "subtract quantity from both sides of the expression"
+* example:
 
-    given "A*x=B", 
+    given "A*x=B", subtractXfromBothSides(feed=2) yields "A*x-2=B-2"
 
 ==== combineLikeTerms ====
 
@@ -174,13 +194,26 @@ Observations on categories of inference rules:
 
 * example
 
-    given "A*x=B", 
+    given "A*k+B*k+C=D", factorOutXfromLHS(feed=k) yields "k*(A+B)+C=D"
 
 ==== factorOutXfromRHS ====
 
 * example: given "A*x=B", 
 
 == calculus ==
+
+==== indefIntOver ====
+
+==== indefIntegration ====
+
+==== indefIntLHSOver ====
+
+==== indefIntRHSOver ====
+
+==== IntOverFromTo ====
+
+==== EvaluateDefiniteIntegral ====
+
 
 ==== expandIntegrand ====
 
@@ -202,26 +235,29 @@ Observations on categories of inference rules:
 
 ==== raiseBothSidesToPower ====
 
-* example: given "A*x=B", 
+* example: 
+
+    given "A*x=B", 
 
 ==== claimEqXequalsEqY ====
 
-* example: given "A*x=B", 
+* example: 
+
+    given "A*x=B", 
 
 
 ==== selectRealParts ====
 
-* example: given "A*x=B", 
+* example: 
+
+    given "A*x=B", 
 
 ==== selectImagParts ====
 
-* example: given "A*x=B", 
+* example: 
 
-==== declareFinalEq ====
+    given "A*x=B", 
 
-==== declareInitialEq ====
-
-==== declareAssumption ====
 
 ==== AssumeNdimensions ====
 
@@ -243,25 +279,11 @@ Observations on categories of inference rules:
 
 ==== expandMagnitudeToConjugate ====
 
-
-
 ==== takeCurlofBothSides ====
 
 ==== applyGradientToScalarFunction ====
 
 ==== applyDivergence ====
-
-==== indefIntOver ====
-
-==== indefIntegration ====
-
-==== indefIntLHSOver ====
-
-==== indefIntRHSOver ====
-
-==== IntOverFromTo ====
-
-==== EvaluateDefiniteIntegral ====
 
 ==== differentiateWRT ====
 
@@ -275,10 +297,13 @@ Observations on categories of inference rules:
 
 ==== bothsidesdotX ====
 
+==== normalizationCondition ====
+
+==== boundaryCondition ====
+
+== quantum ==
+
 ==== applyOperatorToKet ====
 
 ==== applyOperatorToBra ====
 
-==== normalizationCondition ====
-
-==== boundaryCondition ====
