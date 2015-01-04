@@ -1,14 +1,84 @@
+Observations on categories of inference rules:
+* pairs which undo each other -- "divide both sides by" versus "multiply both sides by"
+* triplets -- "add X to LHS" and "add X to RHS" and "add X to both sides"
+
 == derivation mechanics ==
 
 ==== claimLHSequalsRHS ====
+
+* verbal: "claim left-hand-side equals right-hand-side of this expression"
+* terminates a derivation
 
 ==== declareIdentity ====
 
 ==== declareGuessSolution ====
 
+==== swapLHSwithRHS ====
+
+* verbal: "swap left-hand-side with the right-hand-side of this expression"
+* example:
+
+    given "A*x=B", swapLHSwithRHS yields "B=A*x"
 
 == algebra ==
 
+==== sumExponents ====
+
+* verbal: sum the exponents of this expression
+* example:
+
+    given "(A^x)*(A^y)=(C^3)*(C^r)+2", sumExponents yields "A^(x+y)=(C^(3+r))+2"
+
+==== sumExponentsLHS ====
+
+* verbal: sum the exponents of left-hand-side of this expression
+* complement of sumExponentsRHS
+* example:
+
+    given "(A^x)*(A^y)=(C^3)*(C^r)+2", sumExponents yields "A^(x+y)=(C^3)*(C^r)+2"
+
+==== sumExponentsRHS ====
+
+* verbal: sum the exponents of left-hand-side of this expression
+* complement of sumExponentsRHS
+* example:
+
+    given "(A^x)*(A^y)=(C^3)*(C^r)+2", sumExponents yields "(A^x)*(A^y)=(C^(3+r))+2"
+
+
+==== addEqXtoEqY ====
+
+* example
+
+    given "A*x=B" and "C*y=F", addEqXtoEqY yields "A*x+C*y=B+F"
+
+==== subRHSofEqXintoEqY ====
+
+* verbal: substitute right-hand-side of expression X into expression Y
+* complement of subLHSofEqXintoEqY
+* example
+
+    given "A*x=B" and "C*y=A*x", subRHSofEqXintoEqY yields "C*y=B"
+
+==== subLHSofEqXintoEqY ====
+
+* verbal: substitute left-hand-side of expression X into expression Y
+* complement of subRHSofEqXintoEqY
+* example
+
+    given "A*x=B" and "C*y=B", subLHSofEqXintoEqY yields "C*y=A*x"
+
+==== multEqXbyEqY ====
+
+* example: given "A*x=B", 
+
+==== LHSofEqXeqLHSofEqY ====
+
+* example: given "A*x=B", 
+
+==== RHSofEqXeqRHSofEqY ====
+
+* example: given "A*x=B", 
 ==== subXforY ====
 
 * verbal: "substitute variable X for variable Y in this expression"
@@ -127,35 +197,6 @@
 
 ==== expandRHS ====
 
-==== swapLHSwithRHS ====
-
-==== sumExponents ====
-
-==== sumExponentsLHS ====
-
-==== sumExponentsRHS ====
-
-==== addEqXtoEqY ====
-
-* example: given "A*x=B", 
-
-==== subRHSofEqXintoEqY ====
-
-* example: given "A*x=B", 
-
-==== subLHSofEqXintoEqY ====
-
-==== multEqXbyEqY ====
-
-* example: given "A*x=B", 
-
-==== LHSofEqXeqLHSofEqY ====
-
-* example: given "A*x=B", 
-
-==== RHSofEqXeqRHSofEqY ====
-
-* example: given "A*x=B", 
 
 ==== EqXisTrueUnderconditionEqY ====
 
