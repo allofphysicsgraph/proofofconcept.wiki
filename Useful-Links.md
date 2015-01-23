@@ -2,6 +2,10 @@ Fundamental rules for physics mathematical derivations?
 
 http://www.physicsforums.com/showthread.php?t=86019
 
+
+https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics
+
+
 # MathML
 
 Content-MathML or OpenMath?
