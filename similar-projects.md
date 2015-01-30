@@ -1,5 +1,9 @@
 # similar projects
 
+http://research.microsoft.com/en-us/um/people/lamport/pubs/proof.pdf
+
+http://research.microsoft.com/en-us/um/people/lamport/pubs/pubs.html#lamport-how-to-write
+
 Comprehensive Physics XI By Narinder Kumar
 https://books.google.com/books?id=Yp6gBq4lXEgC&lpg=PP1&pg=PP1#v=onepage&q&f=false
 
