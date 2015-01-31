@@ -7,6 +7,10 @@ https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics
 
 https://news.ycombinator.com/item?id=8931564
 
+
+https://www.dartmouth.edu/~matc/MathDrama/reading/Hamming.html
+
+
 # MathML
 
 Content-MathML or OpenMath?
