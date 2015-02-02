@@ -1,36 +1,45 @@
+# Physics 
 
-# Leslie Lamport math proof notation 
+## websites
+
+[Visual static concept graph for physics](http://hyperphysics.phy-astr.gsu.edu/hbase/hph.html)  
+http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html
+
+[Equationmap](http://Equationmap.com), a startup. Input: (Tex file) or (web GUI with Latex syntax). Output: (graph rendered in browser) or (Tex file). Can store graphs.&nbsp;
+
+http://dfcd.net/articles/derivations/derivations.html  
+A very small collection of derivations with almost no explanation
+
+http://ww2.valdosta.edu/~cbarnbau/personal/teaching_MISC/deriv_phys.htm
+
+http://proofs.wiki/Category:Physics  
+https://news.ycombinator.com/item?id=8980791
+
+## Text books
+
+Comprehensive Physics XI By Narinder Kumar  
+https://books.google.com/books?id=Yp6gBq4lXEgC&lpg=PP1&pg=PP1#v=onepage&q&f=false
+
+# Math proof
+
+## Papers
+
+[Hilbert's program](https://en.wikipedia.org/wiki/Hilbert's_program). My intent is similar for physics, though not as rigorous
+
+
+Leslie Lamport math proof notation 
  
 http://research.microsoft.com/en-us/um/people/lamport/pubs/proof.pdf
 
 http://research.microsoft.com/en-us/um/people/lamport/pubs/pubs.html#lamport-how-to-write
 
-# Text books on Physics
+## web pages
 
-Comprehensive Physics XI By Narinder Kumar  
-https://books.google.com/books?id=Yp6gBq4lXEgC&lpg=PP1&pg=PP1#v=onepage&q&f=false
-
-# websites
-
-http://proofs.wiki/Category:Physics  
-https://news.ycombinator.com/item?id=8980791
-
-
-
-http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html
-
-http://ww2.valdosta.edu/~cbarnbau/personal/teaching_MISC/deriv_phys.htm
-
-http://dfcd.net/articles/derivations/derivations.html
-
+https://proofwiki.org/wiki/Main_Page
 
 [Mizar](http://mizar.uwb.edu.pl/project/): an attempt to reconstruct mathematical vernacular in a computer-oriented environment
 
 [Symbolab](http://Symbolab.com), a private company. Input: web GUI with Latex syntax. Output: solved solution showing steps in browser
-
-
-[Equationmap](http://Equationmap.com), a startup. Input: (Tex file) or (web GUI with Latex syntax). Output: (graph rendered in browser) or (Tex file). Can store graphs.&nbsp;
-
 
 [MathDox](http://mathdox.org/formulaeditor/) formula editor. Input: web GUI for equations. Output: (equation rendered in browser) or (OpenMath) or (MathML)
 
@@ -41,15 +50,15 @@ http://dfcd.net/articles/derivations/derivations.html
 <a href="http://hyperphysics.phy-astr.gsu.edu/hbase/hph.html">http://hyperphysics.phy-astr.gsu.edu/hbase/hph.html</a>
 graph of physics concepts
 
+# Knowledge graphs
 
-<a href="http://www.google.com/insidesearch/features/search/knowledge.html">Google's knowledge graph</a>. Input:
-
-
-<a href="http://cmap.ihmc.us/">CMapTools knowledge modeling kit</a>
+[Google's knowledge graph](http://www.google.com/insidesearch/features/search/knowledge.html)
 
 
-<a href="http://www.dfcd.net/articles/derivations/derivations.html">http://www.dfcd.net/articles/derivations/derivations.html</a>
-A very small collection of derivations with almost no explanation
+[CMapTools knowledge modeling kit](http://cmap.ihmc.us/)
+
+
+
 
 
 <a href="http://www.science20.com/curious_inquirer/most_famous_equation_physics_and_its_derivation-89948">http://www.science20.com/curious_inquirer/most_famous_equation_physics_and_its_derivation-89948</a>
@@ -79,16 +88,13 @@ Online physics textbook
 <a href="https://en.wikipedia.org/wiki/PlanetPhysics">Wikipedia description of Planet Physics</a> (no longer exists)
 
 
-<a href="http://hyperphysics.phy-astr.gsu.edu/hbase/hph.html">Visual static concept graph for physics</a>
 
 
-<a href="https://en.wikipedia.org/wiki/Hilbert's_program">Hilbert's program</a> for mathematics. My intent is similar for physics, though not as rigorous
+
 
 <a href="https://pomax.github.io/bezierinfo">A Primer on Bézier Curves</a>
 
 
 # Projects which are not related
 
-
 <a href="https://en.wikipedia.org/wiki/GOFAI">Artificial Intelligence</a>
-
