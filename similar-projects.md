@@ -8,12 +8,16 @@ http://research.microsoft.com/en-us/um/people/lamport/pubs/pubs.html#lamport-how
 # Text books on Physics
 
 Comprehensive Physics XI By Narinder Kumar
+
 https://books.google.com/books?id=Yp6gBq4lXEgC&lpg=PP1&pg=PP1#v=onepage&q&f=false
 
 # websites
 
 http://proofs.wiki/Category:Physics
+
 https://news.ycombinator.com/item?id=8980791
+
+
 
 http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html
 
