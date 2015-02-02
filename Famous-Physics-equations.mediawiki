@@ -14,6 +14,10 @@ It's not clear to me how
 * https://en.wikipedia.org/wiki/Bra%E2%80%93ket_notation
 fit mathematically as syntax rules
 
+== Simple Harmonic Motion ==
+
+https://en.wikibooks.org/wiki/A-level_Physics_(Advancing_Physics)/Simple_Harmonic_Motion/Mathematical_Derivation
+
 == Maxwell's equations ==
 
     python bin/list_connection_sets.py | grep -i maxwell
