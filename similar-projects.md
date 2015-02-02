@@ -21,8 +21,8 @@ https://news.ycombinator.com/item?id=8980791
 
 ## Text books
 
-Comprehensive Physics XI By Narinder Kumar  
-https://books.google.com/books?id=Yp6gBq4lXEgC&lpg=PP1&pg=PP1#v=onepage&q&f=false
+[Comprehensive Physics XI](https://books.google.com/books?id=Yp6gBq4lXEgC&lpg=PP1&pg=PP1#v=onepage&q&f=false) By Narinder Kumar  
+
 
 # Math proof
 
@@ -31,10 +31,8 @@ https://books.google.com/books?id=Yp6gBq4lXEgC&lpg=PP1&pg=PP1#v=onepage&q&f=fals
 [Hilbert's program](https://en.wikipedia.org/wiki/Hilbert's_program). My intent is similar for physics, though not as rigorous
 
 
-Leslie Lamport math proof notation 
- 
-http://research.microsoft.com/en-us/um/people/lamport/pubs/proof.pdf
-
+Leslie Lamport math proof notation  
+http://research.microsoft.com/en-us/um/people/lamport/pubs/proof.pdf  
 http://research.microsoft.com/en-us/um/people/lamport/pubs/pubs.html#lamport-how-to-write
 
 ## web pages
