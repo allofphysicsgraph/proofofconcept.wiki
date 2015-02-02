@@ -7,14 +7,12 @@ http://research.microsoft.com/en-us/um/people/lamport/pubs/pubs.html#lamport-how
 
 # Text books on Physics
 
-Comprehensive Physics XI By Narinder Kumar
-
+Comprehensive Physics XI By Narinder Kumar  
 https://books.google.com/books?id=Yp6gBq4lXEgC&lpg=PP1&pg=PP1#v=onepage&q&f=false
 
 # websites
 
-http://proofs.wiki/Category:Physics
-
+http://proofs.wiki/Category:Physics  
 https://news.ycombinator.com/item?id=8980791
 
 
@@ -26,20 +24,18 @@ http://ww2.valdosta.edu/~cbarnbau/personal/teaching_MISC/deriv_phys.htm
 http://dfcd.net/articles/derivations/derivations.html
 
 
+[Mizar](http://mizar.uwb.edu.pl/project/): an attempt to reconstruct mathematical vernacular in a computer-oriented environment
 
-<a href="http://mizar.uwb.edu.pl/project/">Mizar</a>: an attempt to reconstruct mathematical vernacular in a computer-oriented environment
-
-
-<a href="http://Symbolab.com">Symbolab.com</a>, a private company. Input: web GUI with Latex syntax. Output: solved solution showing steps in browser
+[Symbolab](http://Symbolab.com), a private company. Input: web GUI with Latex syntax. Output: solved solution showing steps in browser
 
 
-<a href="http://Equationmap.com">Equationmap.com</a>, a startup. Input: (Tex file) or (web GUI with Latex syntax). Output: (graph rendered in browser) or (Tex file). Can store graphs.&nbsp;
+[Equationmap](http://Equationmap.com), a startup. Input: (Tex file) or (web GUI with Latex syntax). Output: (graph rendered in browser) or (Tex file). Can store graphs.&nbsp;
 
 
-<a href="http://mathdox.org/formulaeditor/">MathDox</a> formula editor. Input: web GUI for equations. Output: (equation rendered in browser) or (OpenMath) or (MathML)
+[MathDox](http://mathdox.org/formulaeditor/) formula editor. Input: web GUI for equations. Output: (equation rendered in browser) or (OpenMath) or (MathML)
 
 
-<a href="http://formula-database.com/release/">Formula-Database.com</a>. Input: web GUI for equations. Output: returns a list of equations similar to query. Each returned equation as the symbols defined.
+[Formula-Database](http://formula-database.com/release). Input: web GUI for equations. Output: returns a list of equations similar to query. Each returned equation as the symbols defined.
 
 
 <a href="http://hyperphysics.phy-astr.gsu.edu/hbase/hph.html">http://hyperphysics.phy-astr.gsu.edu/hbase/hph.html</a>
@@ -95,5 +91,4 @@ Online physics textbook
 
 
 <a href="https://en.wikipedia.org/wiki/GOFAI">Artificial Intelligence</a>
-
 
