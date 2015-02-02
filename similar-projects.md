@@ -2,6 +2,10 @@
 
 ## websites
 
+[Wikipedia description of Planet Physics](https://en.wikipedia.org/wiki/PlanetPhysics) (no longer exists)
+
+[Online physics textbook](http://physics.info/)
+
 [Visual static concept graph for physics](http://hyperphysics.phy-astr.gsu.edu/hbase/hph.html)  
 http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html
 
@@ -58,26 +62,6 @@ http://blog.stephenwolfram.com/2014/08/computational-knowledge-and-the-future-of
 
 [CMapTools knowledge modeling kit](http://cmap.ihmc.us/)
 
-
-
-
-
-<a href="http://www.science20.com/curious_inquirer/most_famous_equation_physics_and_its_derivation-89948">http://www.science20.com/curious_inquirer/most_famous_equation_physics_and_its_derivation-89948</a>
-Derivation of E=mc^2
-
-
-<a href="https://en.wikibooks.org/wiki/A-level_Physics_(Advancing_Physics)/Simple_Harmonic_Motion/Mathematical_Derivation">Wikibooks entry on simple harmonic motion</a>
-
-
-<a href="http://dev.physicslab.org/Document.aspx?doctype=3&amp;filename=AtomicNuclear_BohrModelDerivation.xml" style="line-height:1.5;background-color:transparent">Bohr Model Derivation</a>
-
-
-<a href="http://physics.info/">http://physics.info/</a>
-Online physics textbook
-
-
-
-<a href="https://en.wikipedia.org/wiki/PlanetPhysics">Wikipedia description of Planet Physics</a> (no longer exists)
 
 # Other
 
