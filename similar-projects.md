@@ -35,6 +35,8 @@ http://research.microsoft.com/en-us/um/people/lamport/pubs/pubs.html#lamport-how
 
 ## web pages
 
+[Graph of topics in Mathematics](http://map.mathweb.org/) 
+
 https://proofwiki.org/wiki/Main_Page
 
 [Mizar](http://mizar.uwb.edu.pl/project/): an attempt to reconstruct mathematical vernacular in a computer-oriented environment
@@ -47,9 +49,8 @@ https://proofwiki.org/wiki/Main_Page
 [Formula-Database](http://formula-database.com/release). Input: web GUI for equations. Output: returns a list of equations similar to query. Each returned equation as the symbols defined.
 
 
-<a href="http://hyperphysics.phy-astr.gsu.edu/hbase/hph.html">http://hyperphysics.phy-astr.gsu.edu/hbase/hph.html</a>
-graph of physics concepts
 
+http://blog.stephenwolfram.com/2014/08/computational-knowledge-and-the-future-of-pure-mathematics/
 # Knowledge graphs
 
 [Google's knowledge graph](http://www.google.com/insidesearch/features/search/knowledge.html)
@@ -75,26 +76,15 @@ Derivation of E=mc^2
 Online physics textbook
 
 
-<a href="https://www.youtube.com/watch?v=-Z-ul0GzzM4">Ajit Narayanan: A word game to communicate in any language</a>
-
-
-<a href="http://map.mathweb.org/">Graph of topics in Mathematics</a> 
-
-
-<a href="http://blog.stephenwolfram.com/2014/08/computational-knowledge-and-the-future-of-pure-mathematics/">http://blog.stephenwolfram.com/2014/08/computational-knowledge-and-the-future-of-pure-mathematics/</a>
-
-
 
 <a href="https://en.wikipedia.org/wiki/PlanetPhysics">Wikipedia description of Planet Physics</a> (no longer exists)
 
+# Other
 
+[Ajit Narayanan: A word game to communicate in any language](https://www.youtube.com/watch?v=-Z-ul0GzzM4)
 
-
-
-
-<a href="https://pomax.github.io/bezierinfo">A Primer on Bézier Curves</a>
-
+[A Primer on Bézier Curves](https://pomax.github.io/bezierinfo)
 
 # Projects which are not related
 
-<a href="https://en.wikipedia.org/wiki/GOFAI">Artificial Intelligence</a>
+[Artificial Intelligence](https://en.wikipedia.org/wiki/GOFAI)
