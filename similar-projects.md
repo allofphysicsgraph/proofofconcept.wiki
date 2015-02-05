@@ -87,15 +87,15 @@ http://arborjs.org/
 http://www.neo4j.org/develop/visualize
 
 
-bl.ocks.org: rkirsling directed graph editor  
+<bl.ocks.org>: rkirsling directed graph editor  
 rkirsling github: "modal logic" used in logical proofs  
 as referenced on Hacker news
 
 http://bl.ocks.org/mbostock/4062045
 
-logicpull.com editor
+<logicpull.com> editor
 
-ryandesign.com/canviz static graph
+<ryandesign.com/canviz> static graph
 
 https://philogb.github.io/jit/demos.html  
 https://philogb.github.io/jit/static/v20/Jit/Examples/ForceDirected/example2.html  
