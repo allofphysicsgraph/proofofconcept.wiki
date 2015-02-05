@@ -73,6 +73,34 @@ https://news.ycombinator.com/item?id=9002971
 
 https://www.google.com/maps
 
+## graphs
+
+
+http://stackoverflow.com/questions/7034/graph-visualization-code-in-javascript/2366237#2366237
+
+http://www.graphdracula.net/
+
+http://sigmajs.org/
+
+http://arborjs.org/
+
+http://www.neo4j.org/develop/visualize
+
+
+bl.ocks.org: rkirsling directed graph editor  
+rkirsling github: "modal logic" used in logical proofs  
+as referenced on Hacker news
+
+http://bl.ocks.org/mbostock/4062045
+
+logicpull.com editor
+
+ryandesign.com/canviz static graph
+
+https://philogb.github.io/jit/demos.html  
+https://philogb.github.io/jit/static/v20/Jit/Examples/ForceDirected/example2.html  
+https://philogb.github.io/jit/static/v20/Jit/Examples/ForceDirected/example2.js  
+
 # Projects which are not related
 
 [Artificial Intelligence](https://en.wikipedia.org/wiki/GOFAI)
