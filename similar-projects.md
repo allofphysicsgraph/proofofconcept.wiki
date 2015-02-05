@@ -51,8 +51,8 @@ https://proofwiki.org/wiki/Main_Page
 [Formula-Database](http://formula-database.com/release). Input: web GUI for equations. Output: returns a list of equations similar to query. Each returned equation as the symbols defined.
 
 
-
 http://blog.stephenwolfram.com/2014/08/computational-knowledge-and-the-future-of-pure-mathematics/
+
 # Knowledge graphs
 
 [Google's knowledge graph](http://www.google.com/insidesearch/features/search/knowledge.html)
@@ -66,6 +66,12 @@ http://blog.stephenwolfram.com/2014/08/computational-knowledge-and-the-future-of
 [Ajit Narayanan: A word game to communicate in any language](https://www.youtube.com/watch?v=-Z-ul0GzzM4)
 
 [A Primer on Bézier Curves](https://pomax.github.io/bezierinfo)
+
+# data visualization
+
+https://news.ycombinator.com/item?id=9002971
+
+https://www.google.com/maps
 
 # Projects which are not related
 
