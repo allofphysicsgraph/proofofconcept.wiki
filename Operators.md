@@ -5,31 +5,43 @@ https://en.wikipedia.org/wiki/List_of_mathematical_symbols
 
 # One argument operators
 
+### Trig functions
 https://en.wikipedia.org/wiki/Trigonometric_functions
 
     sin()      sine
     cos()      cosine
     tan()      tangent
+    cot()
+    sec()
+    csc()
 
+### Inverse Trig functions
 https://en.wikipedia.org/wiki/Inverse_trigonometric_functions
 
     arcsin()
     arccos()
     arctan()
+    arccot()
+    arcsec()
+    arccsc()
 
+### Hyperbolic Trig functions
 https://en.wikipedia.org/wiki/Hyperbolic_function
 
     sinh()     hyperbolic sine
     cosh()     hyperbolic cosine
     tanh()     hyperbolic tangent
+    coth()
+    sech()
+    csch()
+    asinh()
+    acosh()
+    atanh()
+    acoth()
+    asech()
+    acsch()
 
-sin    cos    tan    cot    sec    csc
-sinh   cosh   tanh   coth   sech   csch
-asin   acos   atan   acot   asec   acsc
-asinh  acosh  atanh  acoth  asech  acsch
-sinc   cosc   atan2
-
-Others
+### Other single-argument operators
 
     exp()                    https://en.wikipedia.org/wiki/Exponential_function
     abs()                    absolute value
@@ -43,6 +55,7 @@ Others
     floor()
     ceil()
     \sqrt{}                  https://en.wikipedia.org/wiki/Square_root
+    det()                    https://en.wikipedia.org/wiki/Determinant
 
 # Two argument operators
 
