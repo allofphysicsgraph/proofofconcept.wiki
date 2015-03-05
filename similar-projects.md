@@ -33,6 +33,29 @@ http://linkedscience.org/lsc/ns/
 
 Text-based rather than mathematical
 
+
+# Semantic web
+
+## MathML
+
+http://semanticweb.org/wiki/Semantic_MathML/0.1
+
+http://semanticweb.org/wiki/Semantic_MathML
+
+http://answers.semanticweb.com/questions/871/mathematical-expressions-in-rdf?page=1&focusedAnswerId=17932#17932
+
+http://stackoverflow.com/questions/15235012/how-to-embed-mathml-in-an-ontology-and-reference-parts-of-it
+
+### Open Biological and Biomedical Ontologies
+
+http://www.obofoundry.org/
+
+### Systems Biology Ontology
+
+http://www.ebi.ac.uk/sbo/main/
+
+
+
 ### OMDoc
 
 https://en.wikipedia.org/wiki/OMDoc
@@ -42,7 +65,6 @@ https://trac.omdoc.org/OMDoc
 https://www.academia.edu/2811079/A_Way_to_Improve_OWL_Documentation
 
 http://www.mathweb.org/wiki/Main_Page
-
 
 # Math
 
