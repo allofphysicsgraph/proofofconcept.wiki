@@ -4,16 +4,27 @@ Only operators necessary for mathematical physics are included. Operators like "
 
 # One argument operators
 
-    sin()
-    cos()
-    tan()
+https://en.wikipedia.org/wiki/Trigonometric_functions
+
+    sin()      sine
+    cos()      cosine
+    tan()      tangent
+
+https://en.wikipedia.org/wiki/Inverse_trigonometric_functions
+
     arcsin()
     arccos()
     arctan()
-    sinh()
-    cosh()
-    tanh()
-    exp()
+
+https://en.wikipedia.org/wiki/Hyperbolic_function
+
+    sinh()     hyperbolic sine
+    cosh()     hyperbolic cosine
+    tanh()     hyperbolic tangent
+
+
+    exp()      https://en.wikipedia.org/wiki/Exponential_function
+    abs()      absolute value
 
 # Two argument operators
 
