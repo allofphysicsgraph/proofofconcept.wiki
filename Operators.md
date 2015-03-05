@@ -22,6 +22,7 @@ https://en.wikipedia.org/wiki/Hyperbolic_function
     cosh()     hyperbolic cosine
     tanh()     hyperbolic tangent
 
+Others
 
     exp()      https://en.wikipedia.org/wiki/Exponential_function
     abs()      absolute value
