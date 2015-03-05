@@ -23,6 +23,12 @@ https://en.wikipedia.org/wiki/Hyperbolic_function
     cosh()     hyperbolic cosine
     tanh()     hyperbolic tangent
 
+sin    cos    tan    cot    sec    csc
+sinh   cosh   tanh   coth   sech   csch
+asin   acos   atan   acot   asec   acsc
+asinh  acosh  atanh  acoth  asech  acsch
+sinc   cosc   atan2
+
 Others
 
     exp()                    https://en.wikipedia.org/wiki/Exponential_function
