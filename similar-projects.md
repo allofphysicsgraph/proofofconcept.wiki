@@ -27,6 +27,10 @@ https://news.ycombinator.com/item?id=8980791
 
 http://www.lncc.br/seminarioDEXL/palestras/Bernardo.pdf
 
+http://linkedscience.org/lsc/ns/
+
+Text-based rather than mathematical
+
 # Math proof
 
 ## Papers
