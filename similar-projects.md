@@ -46,6 +46,8 @@ http://answers.semanticweb.com/questions/871/mathematical-expressions-in-rdf?pag
 
 http://stackoverflow.com/questions/15235012/how-to-embed-mathml-in-an-ontology-and-reference-parts-of-it
 
+http://www.openmath.org/cd/contrib/cd/rdf.xhtml
+
 ### Open Biological and Biomedical Ontologies
 
 http://www.obofoundry.org/
