@@ -25,13 +25,23 @@ https://news.ycombinator.com/item?id=8980791
 
 ## projects
 
+### Linked Science 
+
 http://www.lncc.br/seminarioDEXL/palestras/Bernardo.pdf
 
 http://linkedscience.org/lsc/ns/
 
 Text-based rather than mathematical
 
-# Math proof
+### OMDoc
+
+https://en.wikipedia.org/wiki/OMDoc
+
+https://trac.omdoc.org/OMDoc
+
+https://www.academia.edu/2811079/A_Way_to_Improve_OWL_Documentation
+
+# Math
 
 ## Papers
 
@@ -43,6 +53,11 @@ http://research.microsoft.com/en-us/um/people/lamport/pubs/proof.pdf
 http://research.microsoft.com/en-us/um/people/lamport/pubs/pubs.html#lamport-how-to-write
 
 ## web pages
+
+Mathematical Knowledge Management  
+http://www.mkm-ig.org/
+
+https://en.wikipedia.org/wiki/Mathematical_knowledge_management
 
 [Graph of topics in Mathematics](http://map.mathweb.org/) 
 
