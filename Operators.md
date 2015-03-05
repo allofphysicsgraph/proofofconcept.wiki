@@ -1,5 +1,7 @@
 summary: Operators used for this project are defined
 
+Only operators necessary for mathematical physics are included. Operators like "subset of" are not included.
+
 # One argument operators
 
     sin()
@@ -23,8 +25,9 @@ summary: Operators used for this project are defined
     +         addition
     \int d    indefinite integral
     -         subtraction
+    %         modulo
 
-## special two argument operators
+## relation (two argument) operators
 The following two argument operators are limited to relating the left-hand side (LHS) and right-hand side (RHS) of a statement
 
     =          equality
