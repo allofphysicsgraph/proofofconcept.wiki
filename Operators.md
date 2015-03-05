@@ -25,23 +25,33 @@ https://en.wikipedia.org/wiki/Hyperbolic_function
 
 Others
 
-    exp()      https://en.wikipedia.org/wiki/Exponential_function
-    abs()      absolute value
-    ln()       natural log
-    L()        https://en.wikipedia.org/wiki/Laplace_transform
+    exp()                    https://en.wikipedia.org/wiki/Exponential_function
+    abs()                    absolute value
+    ln()                     natural log
+    \mathcal{}               https://en.wikipedia.org/wiki/Laplace_transform
+    curl(), aka \nabla x     https://en.wikipedia.org/wiki/Curl_%28mathematics%29
+    gradient(), aka \nabla   https://en.wikipedia.org/wiki/Gradient
+    div(), aka \nabla \cdot  https://en.wikipedia.org/wiki/Divergence
+    min()
+    max()
+    floor()
+    ceil()
+    \sqrt{}                  https://en.wikipedia.org/wiki/Square_root
 
 # Two argument operators
 
-    *         multiplication
-    x         cross product
-    \         division
-    ^         to the power
-    \cdot     dot product
-    +         addition
-    \int d    indefinite integral
-    -         subtraction
-    %         modulo
+    *            multiplication
+    x            cross product
+    \            division
+    ^            to the power
+    \cdot        dot product
+    +            addition
+    \int d       indefinite integral
+    \oint d      indefinite surface integral
+    -            subtraction
+    %            modulo
     log_{}()     log, arbitrary base, default base 10
+    \sqrt^{}()   https://en.wikipedia.org/wiki/Nth_root    equivalent to raising to inverse power
 
 ## relation (two argument) operators
 The following two argument operators are limited to relating the left-hand side (LHS) and right-hand side (RHS) of a statement
@@ -55,10 +65,15 @@ The following two argument operators are limited to relating the left-hand side 
     \propto    proportional to
     \neq       not equal to
 
+# Three arguments
+
+    \Pi_{}^{}()                    https://en.wikipedia.org/wiki/Multiplication#Capital_Pi_notation
+    \Sum_{}^{}                     https://en.wikipedia.org/wiki/Summation
 
 # Four arguments 
 
     \int^{}_{}() d()
+    \oint^{}_{}() d()
 
 Example usage:
 
