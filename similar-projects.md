@@ -23,6 +23,9 @@ https://news.ycombinator.com/item?id=8980791
 
 [Comprehensive Physics XI](https://books.google.com/books?id=Yp6gBq4lXEgC&lpg=PP1&pg=PP1#v=onepage&q&f=false) By Narinder Kumar  
 
+## projects
+
+http://www.lncc.br/seminarioDEXL/palestras/Bernardo.pdf
 
 # Math proof
 
