@@ -11,7 +11,7 @@ https://en.wikipedia.org/wiki/Trigonometric_functions
     sin()      sine
     cos()      cosine
     tan()      tangent
-    cot()
+    cot()      cotangent
     sec()
     csc()
 
@@ -31,15 +31,18 @@ https://en.wikipedia.org/wiki/Hyperbolic_function
     sinh()     hyperbolic sine
     cosh()     hyperbolic cosine
     tanh()     hyperbolic tangent
-    coth()
+    coth()     hyperbolic cotangent 
     sech()
     csch()
-    asinh()
-    acosh()
-    atanh()
-    acoth()
-    asech()
-    acsch()
+
+### Inverse Hyperbolic Trig functions
+
+    asinh()    inverse hyperbolic sine
+    acosh()    inverse hyperbolic cosine
+    atanh()    inverse hyperbolic tangent
+    acoth()    inverse hyperbolic cotangent
+    asech()    inverse hyperbolic 
+    acsch()    inverse hyperbolic 
 
 ### Other single-argument operators
 
@@ -56,6 +59,9 @@ https://en.wikipedia.org/wiki/Hyperbolic_function
     ceil()
     \sqrt{}                  https://en.wikipedia.org/wiki/Square_root
     det()                    https://en.wikipedia.org/wiki/Determinant
+    !                        https://en.wikipedia.org/wiki/Factorial
+    ^{\dagger}   Hermitian conjugate
+    ^{T}         transpose of matrix
 
 # Two argument operators
 
@@ -71,6 +77,8 @@ https://en.wikipedia.org/wiki/Hyperbolic_function
     %            modulo
     log_{}()     log, arbitrary base, default base 10
     \sqrt^{}()   https://en.wikipedia.org/wiki/Nth_root    equivalent to raising to inverse power
+    \frac{d}{d}  https://en.wikipedia.org/wiki/Derivative
+    \frac{\partial}{\partial}   https://en.wikipedia.org/wiki/Partial_derivative
 
 ## relation (two argument) operators
 The following two argument operators are limited to relating the left-hand side (LHS) and right-hand side (RHS) of a statement
@@ -88,6 +96,7 @@ The following two argument operators are limited to relating the left-hand side 
 
     \Pi_{}^{}()                    https://en.wikipedia.org/wiki/Multiplication#Capital_Pi_notation
     \Sum_{}^{}                     https://en.wikipedia.org/wiki/Summation
+    \lim_{ \rightarrow }()         https://en.wikipedia.org/wiki/Limit_%28mathematics%29
 
 # Four arguments 
 
