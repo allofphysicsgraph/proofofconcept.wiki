@@ -1,6 +1,6 @@
 summary: Operators used for this project are defined
 
-Only operators necessary for mathematical physics are included. Operators like "subset of" are not included.
+Only operators necessary for mathematical physics are included. Operators like "subset of" are not included. I don't include casting, ie int() and float()
 
 # One argument operators
 
@@ -26,6 +26,8 @@ Others
 
     exp()      https://en.wikipedia.org/wiki/Exponential_function
     abs()      absolute value
+    ln()       natural log
+    log()      log, arbitrary base, default base 10
 
 # Two argument operators
 
