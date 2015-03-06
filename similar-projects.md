@@ -36,6 +36,14 @@ Text-based rather than mathematical
 
 # Semantic web
 
+## Physics
+
+http://www.astro.umd.edu/~eshaya/astro-onto/
+
+### Ontology of Physics for Biology
+
+http://sbp.bhi.washington.edu/projects/the-ontology-of-physics-for-biology-opb
+
 ## MathML
 
 http://semanticweb.org/wiki/Semantic_MathML/0.1
