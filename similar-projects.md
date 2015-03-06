@@ -23,6 +23,11 @@ https://news.ycombinator.com/item?id=8980791
 
 [Comprehensive Physics XI](https://books.google.com/books?id=Yp6gBq4lXEgC&lpg=PP1&pg=PP1#v=onepage&q&f=false) By Narinder Kumar  
 
+    @BOOK{
+    title={Comprehensive Physics XI},
+    author={N.~Kumar},
+    }
+
 ## projects
 
 ### Linked Science 
@@ -35,6 +40,13 @@ Text-based rather than mathematical
 
 
 # Semantic web
+
+    @ARTICLE{
+    title={Ontologies and Languages for Representing Mathematical Knowledge on the Semantic Web},
+    author={C.~Lange},
+    url={http://www.semantic-web-journal.net/sites/default/files/swj122_3.pdf}
+    }
+
 
 ## Physics
 
@@ -65,7 +77,6 @@ http://www.obofoundry.org/
 http://www.ebi.ac.uk/sbo/main/
 
 
-
 ### OMDoc
 
 https://en.wikipedia.org/wiki/OMDoc
@@ -78,14 +89,18 @@ http://www.mathweb.org/wiki/Main_Page
 
 # Math
 
-## Papers
-
 [Hilbert's program](https://en.wikipedia.org/wiki/Hilbert's_program). My intent is similar for physics, though not as rigorous
 
 
 Leslie Lamport math proof notation  
-http://research.microsoft.com/en-us/um/people/lamport/pubs/proof.pdf  
-http://research.microsoft.com/en-us/um/people/lamport/pubs/pubs.html#lamport-how-to-write
+
+    @ARTICLE{
+    year={2011},
+    author={L.~Lamport},
+    title={How to Write a 21st Century Proof},
+    url={http://research.microsoft.com/en-us/um/people/lamport/pubs/proof.pdf},
+    note={http://research.microsoft.com/en-us/um/people/lamport/pubs/pubs.html#lamport-how-to-write}
+    }
 
 ## web pages
 
