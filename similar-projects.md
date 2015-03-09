@@ -173,6 +173,9 @@ https://philogb.github.io/jit/demos.html
 https://philogb.github.io/jit/static/v20/Jit/Examples/ForceDirected/example2.html  
 https://philogb.github.io/jit/static/v20/Jit/Examples/ForceDirected/example2.js  
 
+
+http://blog.codinghorror.com/our-programs-are-fun-to-use/
+
 # Projects which are not related
 
 [Artificial Intelligence](https://en.wikipedia.org/wiki/GOFAI)
