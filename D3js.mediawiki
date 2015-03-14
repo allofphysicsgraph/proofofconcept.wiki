@@ -1,0 +1,40 @@
+==== D3 tutorials ====
+https://www.dashingd3js.com/d3js-first-steps
+https://www.dashingd3js.com/table-of-contents
+
+http://www.recursion.org/d3-for-mere-mortals/
+
+==== Force-directed graphs in D3 ====
+https://github.com/mbostock/d3/wiki/Force-Layout
+
+http://christopheviau.com/d3list/gallery.html#visualizationType=force%20layout
+
+==== interactive Force-directed graphs in D3 ====
+http://bl.ocks.org/mbostock/4062045
+
+==== interactive Force-directed graphs in D3 with labels ====
+http://www.coppelia.io/2014/07/an-a-to-z-of-extra-features-for-the-d3-force-layout/
+
+http://bl.ocks.org/MoritzStefaner/1377729
+
+http://codepen.io/mulderp/full/KGFvx
+http://thinkingonthinking.com/Getting-Started-With-D3/
+
+http://graus.nu/blog/force-directed-graphs-playing-around-with-d3-js/
+http://graus.nu/d3/
+
+==== interactive Force-directed graphs in D3 with labels and zoom ====
+http://vowl.visualdataweb.org/webvowl/index.html
+
+
+==== Math in D3 ====
+http://www.mathjax.org/mathjax-community-update-5/
+http://www.nowherenearithaca.com/2013/12/equationlognormalhover-border1px-solid.html
+
+http://stackoverflow.com/questions/27840705/rendering-mathml-on-svg-using-d3-js
+http://jsfiddle.net/p3wuu2pw/7/
+
+https://gist.github.com/chrisbrich/3391642
+
+
+
