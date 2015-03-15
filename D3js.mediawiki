@@ -12,10 +12,17 @@ http://christopheviau.com/d3list/gallery.html#visualizationType=force%20layout
 ==== interactive Force-directed graphs in D3 ====
 http://bl.ocks.org/mbostock/4062045
 
+http://mbostock.github.io/d3/talk/20111116/force-collapsible.html
+
+
 ==== interactive Force-directed graphs in D3 with labels ====
 http://www.coppelia.io/2014/07/an-a-to-z-of-extra-features-for-the-d3-force-layout/
 
 http://bl.ocks.org/MoritzStefaner/1377729
+
+http://bl.ocks.org/mbostock/1093130
+
+http://www.d3noob.org/2013/03/d3js-force-directed-graph-example-basic.html
 
 http://codepen.io/mulderp/full/KGFvx<BR>
 http://thinkingonthinking.com/Getting-Started-With-D3/
