@@ -158,8 +158,9 @@ http://arborjs.org/
 
 http://www.neo4j.org/develop/visualize
 
+http://bl.ocks.org/rkirsling/5001347
 
-<bl.ocks.org>: rkirsling directed graph editor  
+rkirsling directed graph editor  
 rkirsling github: "modal logic" used in logical proofs  
 as referenced on Hacker news
 
