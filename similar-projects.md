@@ -180,3 +180,5 @@ http://blog.codinghorror.com/our-programs-are-fun-to-use/
 # Projects which are not related
 
 [Artificial Intelligence](https://en.wikipedia.org/wiki/GOFAI)
+
+https://en.wikipedia.org/wiki/General_Problem_Solver
