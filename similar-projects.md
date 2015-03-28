@@ -136,6 +136,7 @@ http://blog.stephenwolfram.com/2014/08/computational-knowledge-and-the-future-of
 
 [CMapTools knowledge modeling kit](http://cmap.ihmc.us/)
 
+https://en.wikipedia.org/wiki/Semantic_network
 
 http://www.gellish.net/
 
