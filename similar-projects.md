@@ -1,5 +1,7 @@
 [Wordnet](https://wordnet.princeton.edu/) and it's [related](http://wordnet.princeton.edu/wordnet/related-projects/) web-based visualizations (see [WordNetEditor](http://wordventure.eti.pg.gda.pl/wne/wne.html), [VisuWords](http://www.visuwords.com/), and [synonym](https://code.google.com/p/synonym/) ) are the closest example of what this project hopes to accomplish for mathemtiacal physics. 
 
+The data structure used for the Physics Derivation Graph is similar to that of [Gellish](https://en.wikipedia.org/wiki/Gellish) 
+
 # Physics 
 
 ## websites
@@ -134,6 +136,10 @@ http://blog.stephenwolfram.com/2014/08/computational-knowledge-and-the-future-of
 
 [CMapTools knowledge modeling kit](http://cmap.ihmc.us/)
 
+
+http://www.gellish.net/
+
+Gellish: A Generic Extensible Ontological Language - Design and Application of a Universal Data Structure :: A. Van Renssen (2005)
 
 # Other
 
