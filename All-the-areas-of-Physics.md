@@ -4,6 +4,8 @@ http://physics.stackexchange.com/questions/16559/proofs-that-every-professional-
 
 https://en.wikipedia.org/wiki/Euler%27s_laws_of_motion
 
+http://physics.info/kinematics-calculus/
+
 # Thermodynamics
 
 # Electrodynamics
