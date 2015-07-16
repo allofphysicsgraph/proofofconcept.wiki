@@ -5,6 +5,7 @@ https://en.wikipedia.org/wiki/Outline_of_physics#Branches_of_physics
 http://physics.stackexchange.com/questions/16559/proofs-that-every-professional-physicist-should-know
 
 These draw on algebra, calculus, differential equ, PDE, and linear algebra
+
 It's not clear to me how
 * https://en.wikipedia.org/wiki/Einstein_notation
 * https://en.wikipedia.org/wiki/Bra%E2%80%93ket_notation
@@ -25,6 +26,13 @@ https://en.wikipedia.org/wiki/Carnot%27s_theorem_(thermodynamics)
 https://en.wikipedia.org/wiki/Euler%27s_laws_of_motion
 
 http://physics.info/kinematics-calculus/
+
+# Atomic physics
+
+## Bohr Model
+
+http://dev.physicslab.org/Document.aspx?doctype=3&filename=AtomicNuclear_BohrModelDerivation.xml
+
 
 # Fluid Dynamics
 
@@ -61,6 +69,11 @@ https://en.wikipedia.org/wiki/Topological_quantum_field_theory
 https://en.wikipedia.org/wiki/Chern%E2%80%93Simons_theory
 
 # Relativity
+
+# Mass-energy relation
+
+http://www.science20.com/curious_inquirer/most_famous_equation_physics_and_its_derivation-89948
+
 
 # String Theory
 
