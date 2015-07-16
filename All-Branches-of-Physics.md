@@ -64,6 +64,12 @@ http://dev.physicslab.org/Document.aspx?doctype=3&filename=AtomicNuclear_BohrMod
 
 https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations
 
+https://en.wikipedia.org/wiki/Derivation_of_the_Navier%E2%80%93Stokes_equations
+
+https://en.wikipedia.org/wiki/Stokes_flow
+
+https://en.wikipedia.org/wiki/Euler_equations_(fluid_dynamics)
+
 # Atmospheric
 
 https://en.wikipedia.org/wiki/Primitive_equations
