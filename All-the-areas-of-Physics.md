@@ -8,6 +8,7 @@ These draw on algebra, calculus, differential equ, PDE, and linear algebra
 It's not clear to me how
 * https://en.wikipedia.org/wiki/Einstein_notation
 * https://en.wikipedia.org/wiki/Bra%E2%80%93ket_notation
+
 fit mathematically as syntax rules
 
 
