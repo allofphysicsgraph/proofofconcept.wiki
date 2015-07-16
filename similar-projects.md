@@ -34,6 +34,10 @@ https://news.ycombinator.com/item?id=8980791
 
 http://www.logic.at/staff/bruno/Papers/2010-PhysicsAndProofTheory-PC.pdf
 
+Asimov's History of Physics
+
+Asimov's Understanding Physics
+
 ## projects
 
 ### Linked Science 
