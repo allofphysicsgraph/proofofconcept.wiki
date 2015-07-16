@@ -4,7 +4,22 @@ https://en.wikipedia.org/wiki/Outline_of_physics#Branches_of_physics
 
 http://physics.stackexchange.com/questions/16559/proofs-that-every-professional-physicist-should-know
 
+These draw on algebra, calculus, differential equ, PDE, and linear algebra
+It's not clear to me how
+* https://en.wikipedia.org/wiki/Einstein_notation
+* https://en.wikipedia.org/wiki/Bra%E2%80%93ket_notation
+fit mathematically as syntax rules
+
+
 # Classical Mechanics
+
+https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence
+
+https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion
+
+https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation
+
+https://en.wikipedia.org/wiki/Carnot%27s_theorem_(thermodynamics)
 
 https://en.wikipedia.org/wiki/Euler%27s_laws_of_motion
 
