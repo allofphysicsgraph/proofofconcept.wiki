@@ -181,6 +181,8 @@ as referenced on Hacker news
 
 http://bl.ocks.org/mbostock/4062045
 
+http://bl.ocks.org/cjrd/6863459
+
 <logicpull.com> editor
 
 <ryandesign.com/canviz> static graph
