@@ -199,3 +199,9 @@ http://blog.codinghorror.com/our-programs-are-fun-to-use/
 [Artificial Intelligence](https://en.wikipedia.org/wiki/GOFAI)
 
 https://en.wikipedia.org/wiki/General_Problem_Solver
+
+## Books that aren't useful
+
+A course of pure mathematics :: G H Hardy
+
+Topology :: J R Munkres
