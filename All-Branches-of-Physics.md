@@ -110,6 +110,10 @@ https://en.wikipedia.org/wiki/Casimir_effect#Derivation_of_Casimir_effect_assumi
 
 https://en.wikipedia.org/wiki/Maxwell%27s_equations
 
+http://fermatslibrary.com/s/feynmans-proof-of-the-maxwell-equations
+
+https://news.ycombinator.com/item?id=11067435
+
 http://www.engr.uconn.edu/~lanbo/DeriveMaxwell.pdf
 
 https://www.youtube.com/watch?v=r2KI8hX4g68
