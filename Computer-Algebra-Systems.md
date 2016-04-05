@@ -1,16 +1,15 @@
 #summary Which Computer Algebra Systems can be used with the physics graph
 
-= Introduction =
+# Introduction
 
 I need a CAS which is free and open source
 
-= Candidates if Latex is the base =
+# Candidates if Latex is the base
 
 Sage
  * Free, Open Source. Large community of active users for support
  * http://www.sagemath.org/doc/tutorial/latex.html
   * gives Latex as output
- * Why not sage: http://stackoverflow.com/questions/17847902/what-is-the-difference-between-sympy-and-sage
 
 Mathematica
  * http://reference.wolfram.com/mathematica/tutorial/GeneratingAndImportingTeX.html
