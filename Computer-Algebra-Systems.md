@@ -1,4 +1,4 @@
-#summary Which Computer Algebra Systems can be used with the physics graph
+Which Computer Algebra Systems could be used with the physics graph
 
 # Introduction
 
@@ -31,13 +31,13 @@ Giac/Xcas
 SymPy
  * http://docs.sympy.org/0.7.3/tutorial/intro.html#why-sympy
 
-= Not what I want =
+# Not what I want
 
 http://latexcalc.sourceforge.net/
  * Only does numeric operations within latex documents
  * "LINCAS: LaTeXCalc is not a Computer Algebra System!"
 
-= MathML instead of Latex =
+# MathML instead of Latex
 
 Instead of storing equations as Latex, store them as MathML (http://www.w3.org/Math/). Then
  * convert from MathML to Latex for rendering in graph: http://xsltml.sourceforge.net/
