@@ -24,19 +24,19 @@ In the long term, it would be nice to parse the snap shots of these sites
  * http://www.proofwiki.org/wiki/Main_Page
  * http://www.proofwiki.org/wiki/Euler%27s_Identity
  * http://www.proofwiki.org/wiki/Euler%27s_Formula
-
  * http://www.artofproblemsolving.com/Wiki/index.php/Main_Page
+ * http://planetphysics.org/encyclopedia/VonNeumannAlgebra.html
+ * http://planetphysics.org/encyclopedia/DielectricConstant2.html
+ * http://planetphysics.org/encyclopedia/DAlembertian.html
+ * http://planetphysics.org/encyclopedia/DiracEquation.html
+ 
 
+                * Site was not available on May 15, 2017
  * http://planetmath.org/encyclopedia/FaradaysLaw.html
  * http://planetmath.org/?method=src&from=objects&name=FaradaysLaw&op=getobj
  * http://planetmath.org/encyclopedia/WaveEquation.html
  * http://planetmath.org/?op=getobj&from=objects&name=TableOfLaplaceTransforms
- * http://planetphysics.org/encyclopedia/VonNeumannAlgebra.html
- * http://planetphysics.org/encyclopedia/DielectricConstant2.html
  * http://planetmath.org/encyclopedia/HalfAngleFormula.html
-
  * http://planetphysics.org/encyclopedia/RayleighRitzMethod.html 
  * http://planetmath.org/?method=src&from=objects&id=10348&op=getobj 
  * http://planetmath.org/?op=getobj&from=objects&id=10375
- * http://planetphysics.org/encyclopedia/DAlembertian.html
- * http://planetphysics.org/encyclopedia/DiracEquation.html
