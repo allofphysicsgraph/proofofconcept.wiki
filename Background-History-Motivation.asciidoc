@@ -16,7 +16,7 @@ http://www.aharef.info/static/htmlgraph/?url=http://google.com
 This graph project has much content to draw from sites like PlanetPhysics and PlanetMath, but the steps between equations are sometimes not well enumerated. On those sites the focus is on definitions rather than mathematical steps between definitions. 
 
 In the long term, it would be nice to parse the snap shots of these sites
- * http://aux.planetmath.org/snapshots/
+ * https://github.com/planetmath
  * http://aux.planetphysics.org/snapshots/ 
 
 = Examples of Derivations and equations =
