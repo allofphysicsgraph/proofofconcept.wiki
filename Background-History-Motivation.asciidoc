@@ -28,6 +28,7 @@ In the long term, it would be nice to parse the snap shots of these sites
  
 
 Site was not available on May 15, 2017
+
  * http://planetphysics.org/encyclopedia/VonNeumannAlgebra.html
  * http://planetphysics.org/encyclopedia/DielectricConstant2.html
  * http://planetphysics.org/encyclopedia/DAlembertian.html
