@@ -12,8 +12,11 @@ The equation indices are my Godel numbers.
 Example of an inference rule: Suppose A=B and B=C and we want to claim A=C. To carry this out, a fourth statement, C=B, is needed.
 
 > declare A=B as statement 1
+> 
 > declare B=C as statement 2
+> 
 > inference rule: swap sides of statement 1. Result: B=A is statement 3
+>  
 > inference rule: left-hand-side of statement 2 is same as left-hand-side of statement 3. Result: C=A is statement 4
 
 Here two inference rules have been used: "swap sides of statement" and "left-hand-side of one statement is identical to left-hand-side of another." Both of these applications of the inference rules can be checked by a computer program.
