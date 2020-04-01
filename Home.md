@@ -3,7 +3,7 @@ In order to visualize the connections between equations in mathematical physics,
 Components:
 * database of statements (equations, inequalities) expressed in latex
 * database of inference rules which act on statements to produce other statements. Example: "multiply both sides of equation by 1"
-* database of connections between adjacent statements by a specific inferenece rule
+* database of connections between adjacent statements by a specific inference rule
 scripts to convert the information in the three databases to a user-friendly format, such as a directed graph or Latex-generated PDF.
 * database of connections between adjacent statements can be checked by a computer algebra system (e.g. SymPy). Problem: Godel's incompleteness theorem says meta-mistakes will not be caught.
 
