@@ -5,7 +5,7 @@ Components:
 * database of inference rules which act on statements to produce other statements. Example: "multiply both sides of equation by 1"
 * database of connections between adjacent statements by a specific inferenece rule
 scripts to convert the information in the three databases to a user-friendly format, such as a directed graph or Latex-generated PDF.
-* database of connections between adjacent statements can be checked by a computer algebra system (i.e., SymPy? ). Problem: Godel's incompleteness theorem says meta-mistakes will not be caught.
+* database of connections between adjacent statements can be checked by a computer algebra system (e.g. SymPy). Problem: Godel's incompleteness theorem says meta-mistakes will not be caught.
 
 The equation indices are my Godel numbers.
 
