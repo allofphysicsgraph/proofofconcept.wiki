@@ -1,12 +1,9 @@
 # How to get started running code in this project
 
-Install Python 2.x
+Install Docker and git, then
 
-Install YAML
+    git clone https://github.com/allofphysicsgraph/proofofconcept.git
+    cd v7_pickle_web_interface/web
+    python create_tmp_db.py ; docker build -t flask_ub .; docker run -it --rm --publish 5000:5000 flask_ub
 
-    sudo apt-get install python-pip
-    sudo pip install pyyaml
-
-Install sympy
-
-    sudo pip install sympy
+Then open a web browser and visit http://localhost:5000
