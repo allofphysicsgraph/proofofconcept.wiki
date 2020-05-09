@@ -5,7 +5,7 @@
 on a Mac the files get stored in a QEMU image,
 
     $ ls -hal /Users/ben/Library/Containers/com.docker.docker/Data//vms/0/Docker.qcow2
--rw-r--r--@ 1 username  staff    57G May  9 08:42 /Users/ben/Library/Containers/com.docker.docker/Data//vms/0/Docker.qcow2
+    -rw-r--r--@ 1 username  staff    57G May  9 08:42 /Users/ben/Library/Containers/com.docker.docker/Data//vms/0/Docker.qcow2
 
 For an overview of where disk space is being used,
 
