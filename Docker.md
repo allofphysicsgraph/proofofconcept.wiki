@@ -17,3 +17,4 @@ For an overview of where disk space is being used,
     Local Volumes       5                   3                   251.1kB             20.79kB (8%)
     Build Cache         0                   0                   0B                  0B
 
+For an explanation of RECLAIMABLE, see https://stackoverflow.com/a/51520627/1164295
