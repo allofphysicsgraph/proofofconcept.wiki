@@ -15,42 +15,31 @@ fit mathematically as syntax rules
 
 # Classical Mechanics
 
-https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence
+* https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence
+* https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion
+* https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation
+* https://en.wikipedia.org/wiki/Euler%27s_laws_of_motion
+* http://physics.info/kinematics-calculus/
 
-https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion
+### Rockets
 
-https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation
+* https://en.wikipedia.org/wiki/Tsiolkovsky_rocket_equation
+* http://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node103.html
+* http://hyperphysics.phy-astr.gsu.edu/hbase/rocket2.html
+* http://exploration.grc.nasa.gov/education/rocket/rktpow.html
 
-https://en.wikipedia.org/wiki/Carnot%27s_theorem_(thermodynamics)
-
-https://en.wikipedia.org/wiki/Euler%27s_laws_of_motion
-
-http://physics.info/kinematics-calculus/
-
-## Rockets
-
-https://en.wikipedia.org/wiki/Tsiolkovsky_rocket_equation
-
-http://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node103.html
-
-http://hyperphysics.phy-astr.gsu.edu/hbase/rocket2.html
-
-http://exploration.grc.nasa.gov/education/rocket/rktpow.html
-
-
-## Simple Harmonic Motion
+### Simple Harmonic Motion
 
 https://en.wikibooks.org/wiki/A-level_Physics_(Advancing_Physics)/Simple_Harmonic_Motion/Mathematical_Derivation
+
 
 ## Circuits
 
 ### Kirchhoff's circuit laws
 
-https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws
-
-http://www.columbia.edu/~dano/courses/power/notes/power/kirchhoff.pdf
-
-http://physics.stackexchange.com/questions/102458/how-can-kvl-kcl-be-derived-from-maxwell-equations
+* https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws
+* http://www.columbia.edu/~dano/courses/power/notes/power/kirchhoff.pdf
+* http://physics.stackexchange.com/questions/102458/how-can-kvl-kcl-be-derived-from-maxwell-equations
 
 
 # Atomic physics
@@ -62,13 +51,10 @@ http://dev.physicslab.org/Document.aspx?doctype=3&filename=AtomicNuclear_BohrMod
 
 # Fluid Dynamics
 
-https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations
-
-https://en.wikipedia.org/wiki/Derivation_of_the_Navier%E2%80%93Stokes_equations
-
-https://en.wikipedia.org/wiki/Stokes_flow
-
-https://en.wikipedia.org/wiki/Euler_equations_(fluid_dynamics)
+* https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations
+* https://en.wikipedia.org/wiki/Derivation_of_the_Navier%E2%80%93Stokes_equations
+* https://en.wikipedia.org/wiki/Stokes_flow
+* https://en.wikipedia.org/wiki/Euler_equations_(fluid_dynamics)
 
 # Atmospheric
 
@@ -76,7 +62,8 @@ https://en.wikipedia.org/wiki/Primitive_equations
 
 # Thermodynamics
 
-https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law
+* https://en.wikipedia.org/wiki/Carnot%27s_theorem_(thermodynamics)
+* https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law
 
 ## Bridgman's thermodynamic equations
 
@@ -86,17 +73,11 @@ https://en.wikipedia.org/wiki/Bridgman%27s_thermodynamic_equations
 
 ## Ideal Gas Law
 
-https://en.wikipedia.org/wiki/Ideal_gas_law
-
-PV=nRT
-
-https://www.youtube.com/watch?v=O1qWYUEm8nM
-
-http://quantumfreak.com/derivation-of-pvnrt-the-equation-of-ideal-gas/
-
-http://chemwiki.ucdavis.edu/Physical_Chemistry/Physical_Properties_of_Matter/Phases_of_Matter/Gases/The_Ideal_Gas_Law
-
-http://physics.stackexchange.com/questions/99347/deriving-combined-gas-law-from-boyles-and-charles-laws
+* https://en.wikipedia.org/wiki/Ideal_gas_law
+* https://www.youtube.com/watch?v=O1qWYUEm8nM
+* http://quantumfreak.com/derivation-of-pvnrt-the-equation-of-ideal-gas/
+*  http://chemwiki.ucdavis.edu/Physical_Chemistry/Physical_Properties_of_Matter/Phases_of_Matter/Gases/The_Ideal_Gas_Law
+* http://physics.stackexchange.com/questions/99347/deriving-combined-gas-law-from-boyles-and-charles-laws
 
 
 # Electrodynamics
@@ -105,18 +86,11 @@ https://en.wikipedia.org/wiki/Casimir_effect#Derivation_of_Casimir_effect_assumi
 
 ## Maxwell's equations 
 
-    python bin/list_connection_sets.py | grep -i maxwell
-    maxwell_to_electric_field_wave_equation
-
-https://en.wikipedia.org/wiki/Maxwell%27s_equations
-
-http://fermatslibrary.com/s/feynmans-proof-of-the-maxwell-equations
-
-https://news.ycombinator.com/item?id=11067435
-
-http://www.engr.uconn.edu/~lanbo/DeriveMaxwell.pdf
-
-https://www.youtube.com/watch?v=r2KI8hX4g68
+* https://en.wikipedia.org/wiki/Maxwell%27s_equations
+* http://fermatslibrary.com/s/feynmans-proof-of-the-maxwell-equations
+* https://news.ycombinator.com/item?id=11067435
+* http://www.engr.uconn.edu/~lanbo/DeriveMaxwell.pdf
+* https://www.youtube.com/watch?v=r2KI8hX4g68
 
 
 # Astrophysics
@@ -229,6 +203,10 @@ http://arxiv.org/abs/1408.3381
 
 http://www.science20.com/curious_inquirer/most_famous_equation_physics_and_its_derivation-89948
 
+# Superconductivity 
+
+* https://portal.ifi.unicamp.br/images/files/graduacao/aulas-on-line/fen-emerg/lecture_notes_BCS.pdf
+* http://www.lassp.cornell.edu/clh/Book-sample/7.3.pdf
 
 # String Theory
 
