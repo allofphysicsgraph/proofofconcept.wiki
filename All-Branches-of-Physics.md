@@ -13,6 +13,9 @@ It's not clear to me how
 
 fit mathematically as syntax rules
 
+# collections of derivations 
+* https://byjus.com/physics/derivation-of-physics-formulas/
+* http://dfcd.net/articles/derivations/derivations.html
 
 # Classical Mechanics
 
