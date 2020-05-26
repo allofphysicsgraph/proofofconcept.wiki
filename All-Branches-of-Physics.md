@@ -1,10 +1,11 @@
-https://en.wikipedia.org/wiki/Branches_of_physics
+Resources:
 
-https://en.wikipedia.org/wiki/Outline_of_physics#Branches_of_physics
+* https://physicsderivationgraph.blogspot.com/2017/07/finding-edges-for-physics-derivation.html
+* https://en.wikipedia.org/wiki/Branches_of_physics
+* https://en.wikipedia.org/wiki/Outline_of_physics#Branches_of_physics
+* http://physics.stackexchange.com/questions/16559/proofs-that-every-professional-physicist-should-know
 
-http://physics.stackexchange.com/questions/16559/proofs-that-every-professional-physicist-should-know
-
-These draw on algebra, calculus, differential equ, PDE, and linear algebra
+The content draws on algebra, calculus, differential equations, PDE, and linear algebra.
 
 It's not clear to me how
 * https://en.wikipedia.org/wiki/Einstein_notation
