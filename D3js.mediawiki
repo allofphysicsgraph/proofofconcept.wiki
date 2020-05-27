@@ -4,6 +4,8 @@ https://www.dashingd3js.com/d3js-first-steps
 
 http://www.recursion.org/d3-for-mere-mortals/
 
+https://medium.com/@sxywu/understanding-the-force-ef1237017d5
+
 ==== Force-directed graphs in D3 ====
 https://github.com/mbostock/d3/wiki/Force-Layout
 
