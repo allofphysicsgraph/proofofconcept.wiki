@@ -1,17 +1,22 @@
-==== D3 tutorials ====
+==== tutorials for d3.js ====
 https://www.dashingd3js.com/table-of-contents<BR>
 https://www.dashingd3js.com/d3js-first-steps
+
+https://news.ycombinator.com/item?id=20887708
 
 http://www.recursion.org/d3-for-mere-mortals/
 
 https://medium.com/@sxywu/understanding-the-force-ef1237017d5
 
-==== Force-directed graphs in D3 ====
-https://github.com/mbostock/d3/wiki/Force-Layout
+https://www.freecodecamp.org/news/how-to-work-with-d3-jss-general-update-pattern-8adce8d55418/
+
+https://github.com/d3/d3/wiki
+
+==== tutorials for force-directed graphs in d3.js ====
 
 http://christopheviau.com/d3list/gallery.html#visualizationType=force%20layout
 
-==== interactive Force-directed graphs in D3 ====
+==== example interactive force-directed graphs in d3.js ====
 http://bl.ocks.org/mbostock/4062045
 
 http://mbostock.github.io/d3/talk/20111116/force-collapsible.html
