@@ -6,21 +6,6 @@ The data structure used for the Physics Derivation Graph is similar to that of [
 
 ## websites
 
-https://physics.info/
-
-Wikipedia description of [Planet Physics](https://en.wikipedia.org/wiki/PlanetPhysics) (no longer exists)
-
-[Online physics textbook](http://physics.info/)
-
-[Visual static concept graph for physics](http://hyperphysics.phy-astr.gsu.edu/hbase/hph.html)  
-http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html
-
-[Equationmap](http://Equationmap.com), a startup. Input: (Tex file) or (web GUI with Latex syntax). Output: (graph rendered in browser) or (Tex file). Can store graphs.&nbsp;
-
-http://dfcd.net/articles/derivations/derivations.html  
-A very small collection of derivations with almost no explanation
-
-http://ww2.valdosta.edu/~cbarnbau/personal/teaching_MISC/deriv_phys.htm
 
 http://proofs.wiki/Category:Physics  
 https://news.ycombinator.com/item?id=8980791
@@ -91,10 +76,6 @@ http://www.ebi.ac.uk/sbo/main/
 
 ### OMDoc
 
-https://en.wikipedia.org/wiki/OMDoc
-
-https://trac.omdoc.org/OMDoc
-
 https://www.academia.edu/2811079/A_Way_to_Improve_OWL_Documentation
 
 http://www.mathweb.org/wiki/Main_Page
@@ -104,15 +85,9 @@ http://www.mathweb.org/wiki/Main_Page
 [Hilbert's program](https://en.wikipedia.org/wiki/Hilbert's_program). My intent is similar for physics, though not as rigorous
 
 
-Leslie Lamport math proof notation  
+  
 
-    @ARTICLE{
-    year={2011},
-    author={L.~Lamport},
-    title={How to Write a 21st Century Proof},
-    url={http://research.microsoft.com/en-us/um/people/lamport/pubs/proof.pdf},
-    note={http://research.microsoft.com/en-us/um/people/lamport/pubs/pubs.html#lamport-how-to-write}
-    }
+
 
 ## web pages
 
