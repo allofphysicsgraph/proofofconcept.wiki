@@ -12,15 +12,6 @@ https://news.ycombinator.com/item?id=8980791
 
 ## Text books
 
-[Comprehensive Physics XI](https://books.google.com/books?id=Yp6gBq4lXEgC&lpg=PP1&pg=PP1#v=onepage&q&f=false) By Narinder Kumar  
-
-    @BOOK{
-    title={Comprehensive Physics XI},
-    author={N.~Kumar},
-    }
-
-http://www.logic.at/staff/bruno/Papers/2010-PhysicsAndProofTheory-PC.pdf
-
 Asimov's History of Physics
 
 Asimov's Understanding Physics
@@ -35,14 +26,6 @@ http://linkedscience.org/lsc/ns/
 
 Text-based rather than mathematical
 
-
-# Semantic web
-
-    @ARTICLE{
-    title={Ontologies and Languages for Representing Mathematical Knowledge on the Semantic Web},
-    author={C.~Lange},
-    url={http://www.semantic-web-journal.net/sites/default/files/swj122_3.pdf}
-    }
 
 
 ## Physics
@@ -85,9 +68,6 @@ http://www.mathweb.org/wiki/Main_Page
 [Hilbert's program](https://en.wikipedia.org/wiki/Hilbert's_program). My intent is similar for physics, though not as rigorous
 
 
-  
-
-
 
 ## web pages
 
@@ -100,34 +80,22 @@ https://en.wikipedia.org/wiki/Mathematical_knowledge_management
 
 https://proofwiki.org/wiki/Main_Page
 
-[Mizar](http://mizar.uwb.edu.pl/project/): an attempt to reconstruct mathematical vernacular in a computer-oriented environment
-
-[Symbolab](http://Symbolab.com), a private company. Input: web GUI with Latex syntax. Output: solved solution showing steps in browser
-
 [MathDox](http://mathdox.org/formulaeditor/) formula editor. Input: web GUI for equations. Output: (equation rendered in browser) or (OpenMath) or (MathML)
 
 
-[Formula-Database](http://formula-database.com/release). Input: web GUI for equations. Output: returns a list of equations similar to query. Each returned equation as the symbols defined.
 
-
-http://blog.stephenwolfram.com/2014/08/computational-knowledge-and-the-future-of-pure-mathematics/
 
 # Knowledge graphs
 
 [Google's knowledge graph](http://www.google.com/insidesearch/features/search/knowledge.html)
 
 
-[CMapTools knowledge modeling kit](http://cmap.ihmc.us/)
-
 https://en.wikipedia.org/wiki/Semantic_network
 
-http://www.gellish.net/
 
-Gellish: A Generic Extensible Ontological Language - Design and Application of a Universal Data Structure :: A. Van Renssen (2005)
 
-# Other
 
-[Ajit Narayanan: A word game to communicate in any language](https://www.youtube.com/watch?v=-Z-ul0GzzM4)
+# Interactive web-based tutorials
 
 [A Primer on Bézier Curves](https://pomax.github.io/bezierinfo)
 
@@ -160,7 +128,7 @@ http://bl.ocks.org/mbostock/4062045
 
 http://bl.ocks.org/cjrd/6863459
 
-<logicpull.com> editor
+
 
 <ryandesign.com/canviz> static graph
 
