@@ -2,22 +2,12 @@ Observations on categories of inference rules:
 * pairs which undo each other -- "divide both sides by" versus "multiply both sides by"
 * triplets -- "add X to LHS" and "add X to RHS" and "add X to both sides"
 
-== derivation mechanics ==
-
-==== declareFinalEq ====
-
-==== declareInitialEq ====
-
-==== declareAssumption ====
 
 ==== claimLHSequalsRHS ====
 
 * verbal: "claim left-hand-side equals right-hand-side of this expression"
 * terminates a derivation
 
-==== declareIdentity ====
-
-==== declareGuessSolution ====
 
 ==== swapLHSwithRHS ====
 
@@ -176,134 +166,10 @@ Observations on categories of inference rules:
 
     given "A*x=B", subtractXfromBothSides(feed=2) yields "A*x-2=B-2"
 
-==== combineLikeTerms ====
-
-* example
-
-    given "A*x=B", 
-
-==== solveForX ====
-
-==== factorOutX ====
-
-* example
-
-    given "A*x=B", 
 
 ==== factorOutXfromLHS ====
 
 * example
 
     given "A*k+B*k+C=D", factorOutXfromLHS(feed=k) yields "k*(A+B)+C=D"
-
-==== factorOutXfromRHS ====
-
-* example: given "A*x=B", 
-
-== calculus ==
-
-==== indefIntOver ====
-
-==== indefIntegration ====
-
-==== indefIntLHSOver ====
-
-==== indefIntRHSOver ====
-
-==== IntOverFromTo ====
-
-==== EvaluateDefiniteIntegral ====
-
-
-==== expandIntegrand ====
-
-== unsorted ==
-==== simplify ====
-
-* example
-
-    given "A*x=B", 
-
-==== makeEqPower ====
-
-==== expandLHS ====
-
-==== expandRHS ====
-
-
-==== EqXisTrueUnderconditionEqY ====
-
-==== raiseBothSidesToPower ====
-
-* example: 
-
-    given "A*x=B", 
-
-==== claimEqXequalsEqY ====
-
-* example: 
-
-    given "A*x=B", 
-
-
-==== selectRealParts ====
-
-* example: 
-
-    given "A*x=B", 
-
-==== selectImagParts ====
-
-* example: 
-
-    given "A*x=B", 
-
-
-==== AssumeNdimensions ====
-
-==== ReplaceCurlWithLeviCevitaSummationContravariant ====
-
-==== ReplaceSummationNotationWithVectorNotation ====
-
-==== replaceScalarWithVector ====
-
-==== conjugateFunctionX ====
-
-==== conjugateBothSides ====
-
-==== conjugateTransposeBothSides ====
-
-==== distributeConjugateTransposeToFactors ====
-
-==== distributeConjugateToFactors ====
-
-==== expandMagnitudeToConjugate ====
-
-==== takeCurlofBothSides ====
-
-==== applyGradientToScalarFunction ====
-
-==== applyDivergence ====
-
-==== differentiateWRT ====
-
-==== partialDiffWRT ====
-
-==== Xcrossbothsidesby ====
-
-==== bothsidescrossX ====
-
-==== Xdotbothsides ====
-
-==== bothsidesdotX ====
-
-==== normalizationCondition ====
-
-==== boundaryCondition ====
-
-== quantum ==
-
-==== applyOperatorToKet ====
-
-==== applyOperatorToBra ====
 
