@@ -18,28 +18,11 @@ https://en.wikipedia.org/wiki/Graph_database
   * http://www.cityinthesky.co.uk/opensource/pdf2svg
 
 = Graph format =
-The following are ways in which the graph can be rendered
+moved to 
+```
+ui_v8_website_flask_neo4j/webserver_for_pdg/templates/jinja2_pages/comparison_of_design_options_database.html
+```
 
-DOT to XML
-http://www.mydarc.de/dl9obn/programming/python/dottoxml/
-
-GXL to GraphML and Vice Versa with XSLT: https://dl.acm.org/citation.cfm?id=1705905
-
-  * GraphML
-    * http://graphml.graphdrawing.org/
-    * https://en.wikipedia.org/wiki/GraphML
-    * http://graphml.graphdrawing.org/primer/graphml-primer.html
-    * GraphML is an specification in XML
-    * human readable
-    * structured text
-    * GraphML supports SVG
-  * GXL (Graph eXchange Language)
-    * https://en.wikipedia.org/wiki/GXL
-    * http://www.gupro.de/GXL/
-  * Trivial Graph Format
-    * https://en.wikipedia.org/wiki/Trivial_Graph_Format
-  * DOT
-    * https://en.wikipedia.org/wiki/DOT_language
 
 = Database format =
 moved to 
