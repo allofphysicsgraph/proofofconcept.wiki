@@ -42,15 +42,10 @@ GXL to GraphML and Vice Versa with XSLT: https://dl.acm.org/citation.cfm?id=1705
     * https://en.wikipedia.org/wiki/DOT_language
 
 = Database format =
-The following are ways the data can be stored
-
-  * XML
-    * human readable
-    * structured text
-    * non-standard tags=not recognized by any other programs
-  * plain text
-    * human readable
-    * non-standard structure
+moved to 
+```
+ui_v8_website_flask_neo4j/webserver_for_pdg/templates/jinja2_pages/comparison_of_design_options_database.html
+```
 
 = Graphing programs =
 The following are ways to render a text graph visually
